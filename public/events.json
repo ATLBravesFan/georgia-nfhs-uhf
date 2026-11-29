@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:42:57.162-05:00",
+  "generated_at": "2026-11-29T17:20:48.957-05:00",
   "eastern_date": "2026-11-29",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
@@ -25,7 +25,5 @@
     }
   },
   "school_name_count": 665,
-  "channels": [],
-  "playback_checked_at": "2026-11-28T03:36:35.276Z",
-  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
+  "channels": []
 }
