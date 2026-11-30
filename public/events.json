@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T12:42:10.181-05:00",
+  "generated_at": "2026-11-30T18:37:23.536-05:00",
   "eastern_date": "2026-11-30",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
   "total_georgia_matches_found": 86,
-  "georgia_channel_count": 86,
-  "currently_live_estimate": 0,
-  "upcoming_next_7_days": 86,
-  "completed_today_but_still_visible": 0,
+  "georgia_channel_count": 85,
+  "currently_live_estimate": 31,
+  "upcoming_next_7_days": 54,
+  "completed_today_but_still_visible": 1,
   "placeholder_active": false,
   "directory_sources": {
     "GHSA": {
@@ -26,40 +26,6 @@
   },
   "school_name_count": 664,
   "channels": [
-    {
-      "id": "ga-nfhs-2070353",
-      "stream_id": 2070353,
-      "extension": "ts",
-      "original_name": "NFHS Network 12: Monroe Area High School vs. Bethlehem Christian Academy Varsity Girls Basketball @ 30 Nov 03:30 PM ET",
-      "name": "Monroe Area High School vs. Bethlehem Christian Academy Varsity Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-11-30T15:30:00.000-05:00",
-      "stop": "2026-11-30T18:00:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Monroe Area High School",
-        "Bethlehem Christian Academy"
-      ],
-      "matched_schools": [
-        {
-          "team": "Monroe Area High School",
-          "core": "monroe area",
-          "confidence": 2
-        },
-        {
-          "team": "Bethlehem Christian Academy",
-          "core": "bethlehem christian academy",
-          "confidence": 1
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-11-30T22:24:33.065Z",
-        "last_video_at": null,
-        "reason": "video_not_decodable",
-        "matchup_confirmed": false
-      }
-    },
     {
       "id": "ga-nfhs-2070346",
       "stream_id": 2070346,
@@ -2629,7 +2595,5 @@
         "matchup_confirmed": false
       }
     }
-  ],
-  "playback_checked_at": "2026-11-30T22:24:44.550Z",
-  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
+  ]
 }
