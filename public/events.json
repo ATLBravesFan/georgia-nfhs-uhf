@@ -25,5 +25,7 @@
     }
   },
   "school_name_count": 663,
-  "channels": []
+  "channels": [],
+  "playback_checked_at": "2026-11-30T22:24:44.550Z",
+  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
 }
