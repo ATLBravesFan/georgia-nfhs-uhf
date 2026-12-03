@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T05:58:54.220-05:00",
-  "eastern_date": "2026-12-02",
+  "generated_at": "2026-12-03T04:34:06.866-05:00",
+  "eastern_date": "2026-12-03",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
@@ -21,9 +21,9 @@
     },
     "GAPPS": {
       "ok": true,
-      "count": 145
+      "count": 144
     }
   },
-  "school_name_count": 664,
+  "school_name_count": 663,
   "channels": []
 }
