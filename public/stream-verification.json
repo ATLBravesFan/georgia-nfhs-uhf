@@ -1,109 +1,136 @@
 {
   "version": 1,
   "streams": {
-    "2070227": {
-      "original_name": "NFHS Network 136: Schley County High School vs. Taylor County High School Middle School Boys And Girls Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:44.550Z",
+    "2069955": {
+      "original_name": "NFHS Network 408: Thales Academy at Flowers Plantation vs. Friendship Christian School Middle School Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:30.209Z",
       "last_result": "video_not_decodable",
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070229": {
-      "original_name": "NFHS Network 134: Brantley County Middle School vs. Bacon County Middle School Middle School Boys And Girls Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:32.758Z",
+    "2069958": {
+      "original_name": "NFHS Network 405: Terrell Academy vs. Fullington Academy Middle School Boys And Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:29.569Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2069976": {
+      "original_name": "NFHS Network 387: Fannin County High School vs. Gordon Central High School Junior Varsity Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:29.056Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2069981": {
+      "original_name": "NFHS Network 382: Strong Rock Christian School vs. Tiftarea Academy Middle School Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:28.204Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2069986": {
+      "original_name": "NFHS Network 377: Calvary Day School vs. Greensboro Day School Middle School Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:27.479Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2069987": {
+      "original_name": "NFHS Network 376: None Lanier Lightning vs North Georgia Tribe @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:26.459Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2069999": {
+      "original_name": "NFHS Network 364: Paideia School vs. The Walker School Junior Varsity Boys Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:26.210Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2070004": {
+      "original_name": "NFHS Network 359: Collins Hill High School vs. Parkview High School Junior Varsity Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:24.895Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2070033": {
+      "original_name": "NFHS Network 330: Dade County High School vs. Northwest Whitfield High School Junior Varsity Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:24.662Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2070037": {
+      "original_name": "NFHS Network 326: Dawson County High School vs. East Forsyth High School Junior Varsity Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:23.622Z",
       "last_result": "video_not_decodable",
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070232": {
-      "original_name": "NFHS Network 131: Wayne County High School vs. Long County High School Junior Varsity Boys Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:43.640Z",
-      "last_result": "video_not_decodable",
+    "2070047": {
+      "original_name": "NFHS Network 316: Winder-Barrow High School vs. Apalachee High School Junior Varsity Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:23.256Z",
+      "last_result": "http_error",
       "last_video_at": null,
-      "consecutive_failures": 1
+      "consecutive_failures": 1,
+      "http_status": 502
     },
-    "2070259": {
-      "original_name": "NFHS Network 104: Lake Oconee Academy vs. Prince Avenue Christian School Middle School Boys And Girls Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:42.610Z",
-      "last_result": "video_not_decodable",
+    "2070062": {
+      "original_name": "NFHS Network 301: Richmond Hill High School vs. Beach High School Junior Varsity Girls Basketball @ 4 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-04T23:30:22.045Z",
+      "last_result": "http_error",
       "last_video_at": null,
-      "consecutive_failures": 1
+      "consecutive_failures": 1,
+      "http_status": 502
     },
-    "2070262": {
-      "original_name": "NFHS Network 101: Central-Talbotton High School vs. Chattahoochee Co. High School Middle School Boys And Girls Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:41.521Z",
-      "last_result": "video_not_decodable",
+    "2070069": {
+      "original_name": "NFHS Network 294: Briarwood Academy vs. David Emanuel Academy Middle School Boys And Girls Basketball @ 4 Dec 04:55 PM ET",
+      "last_checked_at": "2026-12-04T23:30:21.705Z",
+      "last_result": "http_error",
       "last_video_at": null,
-      "consecutive_failures": 1
+      "consecutive_failures": 1,
+      "http_status": 502
     },
-    "2070273": {
-      "original_name": "NFHS Network 90: Atkinson County Middle School vs. Scintilla Charter Academy Middle School Girls Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:40.629Z",
-      "last_result": "video_not_decodable",
+    "2070076": {
+      "original_name": "NFHS Network 287: Coastal HomeSchool vs. Faith Baptist Christian Academy Middle School Boys Basketball @ 4 Dec 04:45 PM ET",
+      "last_checked_at": "2026-12-04T23:30:20.657Z",
+      "last_result": "http_error",
       "last_video_at": null,
-      "consecutive_failures": 1
+      "consecutive_failures": 1,
+      "http_status": 403
     },
-    "2070274": {
-      "original_name": "NFHS Network 89: Lanier Christian Academy vs. Fulton Science Academy Middle School Girls Basketball @ 30 Nov 05:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:39.726Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070283": {
-      "original_name": "NFHS Network 80: Gilmer High School vs. Fannin County High School Middle School Girls Basketball @ 30 Nov 05:15 PM ET",
-      "last_checked_at": "2026-11-30T22:24:37.671Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070295": {
-      "original_name": "NFHS Network 69: Deerfield-Windsor School vs. Byne Christian School Middle School Girls Basketball @ 30 Nov 05:00 PM ET",
-      "last_checked_at": "2026-11-30T22:24:36.940Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070309": {
-      "original_name": "NFHS Network 56: Johnson County High School vs. Castlewood High School Junior Varsity Girls Basketball @ 30 Nov 05:00 PM ET",
-      "last_checked_at": "2026-11-30T22:24:35.578Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070325": {
-      "original_name": "NFHS Network 40: Mountain View High School vs. Berkmar High School Junior Varsity Girls Basketball @ 30 Nov 05:00 PM ET",
-      "last_checked_at": "2026-11-30T22:24:42.527Z",
+    "2070091": {
+      "original_name": "NFHS Network 272: Academy of Richmond County vs. Lakeside High School - Evans Junior Varsity Girls Basketball @ 4 Dec 04:30 PM ET",
+      "last_checked_at": "2026-12-04T23:30:19.990Z",
       "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070337": {
-      "original_name": "NFHS Network 28: Citizens Christian Academy vs. Pinewood Christian Academy Junior Varsity Girls Basketball @ 30 Nov 04:45 PM ET",
-      "last_checked_at": "2026-11-30T22:24:34.526Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070346": {
-      "original_name": "NFHS Network 19: Calvary Christian Junior Varsity Girls Basketball @ 30 Nov 04:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:34.666Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070353": {
-      "original_name": "NFHS Network 12: Monroe Area High School vs. Bethlehem Christian Academy Varsity Girls Basketball @ 30 Nov 03:30 PM ET",
-      "last_checked_at": "2026-11-30T22:24:33.065Z",
-      "last_result": "video_not_decodable",
+    "2070137": {
+      "original_name": "NFHS Network 226: West Laurens High School vs. Long County High School Junior Varsity Girls Basketball @ 4 Dec 04:30 PM ET",
+      "last_checked_at": "2026-12-04T23:30:19.957Z",
+      "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-11-30T22:24:44.550Z",
-  "last_run_checks": 14,
+  "last_run_at": "2026-12-04T23:30:30.209Z",
+  "last_run_checks": 16,
   "last_run_outcomes": {
-    "video_not_decodable": 13,
-    "network_error": 1
+    "network_error": 2,
+    "http_error": 12,
+    "video_not_decodable": 2
   }
 }
