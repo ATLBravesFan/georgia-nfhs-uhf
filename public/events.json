@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T12:07:19.280-05:00",
+  "generated_at": "2026-12-04T19:21:02.015-05:00",
   "eastern_date": "2026-12-04",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
   "total_georgia_matches_found": 290,
-  "georgia_channel_count": 290,
-  "currently_live_estimate": 0,
-  "upcoming_next_7_days": 290,
-  "completed_today_but_still_visible": 0,
+  "georgia_channel_count": 284,
+  "currently_live_estimate": 157,
+  "upcoming_next_7_days": 126,
+  "completed_today_but_still_visible": 6,
   "placeholder_active": false,
   "directory_sources": {
     "GHSA": {
@@ -21,194 +21,11 @@
     },
     "GAPPS": {
       "ok": true,
-      "count": 144
+      "count": 143
     }
   },
-  "school_name_count": 663,
+  "school_name_count": 662,
   "channels": [
-    {
-      "id": "ga-nfhs-2070245",
-      "stream_id": 2070245,
-      "extension": "ts",
-      "original_name": "NFHS Network 118: Evangel Christian High School vs. The First Academy Varsity Boys Basketball @ 4 Dec 02:00 PM ET",
-      "name": "Evangel Christian High School vs. The First Academy Varsity Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-04T14:00:00.000-05:00",
-      "stop": "2026-12-04T16:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Evangel Christian High School",
-        "The First Academy"
-      ],
-      "matched_schools": [
-        {
-          "team": "The First Academy",
-          "core": "first academy",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070203",
-      "stream_id": 2070203,
-      "extension": "ts",
-      "original_name": "NFHS Network 160: St Pius X High School vs. Geneva School Of Boerne Varsity Girls Soccer @ 4 Dec 03:00 PM ET",
-      "name": "St Pius X High School vs. Geneva School Of Boerne Varsity Girls Soccer",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-04T15:00:00.000-05:00",
-      "stop": "2026-12-04T17:30:00.000-05:00",
-      "sport": "Soccer",
-      "teams": [
-        "St Pius X High School",
-        "Geneva School Of Boerne"
-      ],
-      "matched_schools": [
-        {
-          "team": "St Pius X High School",
-          "core": "st pius x",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070156",
-      "stream_id": 2070156,
-      "extension": "ts",
-      "original_name": "NFHS Network 207: Walnut Grove High School Junior Varsity Boys Basketball @ 4 Dec 04:00 PM ET",
-      "name": "Walnut Grove High School Junior Varsity Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-04T16:00:00.000-05:00",
-      "stop": "2026-12-04T18:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Walnut Grove High School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Walnut Grove High School",
-          "core": "walnut grove",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070150",
-      "stream_id": 2070150,
-      "extension": "ts",
-      "original_name": "NFHS Network 213: Shiloh High School vs. Meadowcreek High School Freshman Boys Basketball @ 4 Dec 04:00 PM ET",
-      "name": "Shiloh High School vs. Meadowcreek High School Freshman Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-04T16:00:00.000-05:00",
-      "stop": "2026-12-04T18:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Shiloh High School",
-        "Meadowcreek High School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Shiloh High School",
-          "core": "shiloh",
-          "confidence": 1
-        },
-        {
-          "team": "Meadowcreek High School",
-          "core": "meadowcreek",
-          "confidence": 1
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070137",
-      "stream_id": 2070137,
-      "extension": "ts",
-      "original_name": "NFHS Network 226: West Laurens High School vs. Long County High School Junior Varsity Girls Basketball @ 4 Dec 04:30 PM ET",
-      "name": "West Laurens High School vs. Long County High School Junior Varsity Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-04T16:30:00.000-05:00",
-      "stop": "2026-12-04T19:00:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "West Laurens High School",
-        "Long County High School"
-      ],
-      "matched_schools": [
-        {
-          "team": "West Laurens High School",
-          "core": "west laurens",
-          "confidence": 2
-        },
-        {
-          "team": "Long County High School",
-          "core": "long county",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-04T23:30:19.957Z",
-        "last_video_at": null,
-        "reason": "network_error",
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070091",
-      "stream_id": 2070091,
-      "extension": "ts",
-      "original_name": "NFHS Network 272: Academy of Richmond County vs. Lakeside High School - Evans Junior Varsity Girls Basketball @ 4 Dec 04:30 PM ET",
-      "name": "Academy of Richmond County vs. Lakeside High School - Evans Junior Varsity Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-04T16:30:00.000-05:00",
-      "stop": "2026-12-04T19:00:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Academy of Richmond County",
-        "Lakeside High School - Evans"
-      ],
-      "matched_schools": [
-        {
-          "team": "Lakeside High School - Evans",
-          "core": "lakeside evans",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-04T23:30:19.990Z",
-        "last_video_at": null,
-        "reason": "network_error",
-        "matchup_confirmed": false
-      }
-    },
     {
       "id": "ga-nfhs-2070076",
       "stream_id": 2070076,
@@ -9206,7 +9023,5 @@
         "matchup_confirmed": false
       }
     }
-  ],
-  "playback_checked_at": "2026-12-04T23:30:30.209Z",
-  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
+  ]
 }
