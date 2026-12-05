@@ -6924,7 +6924,7 @@
       "stream_id": 2066655,
       "extension": "ts",
       "original_name": "NFHS Network 3651: North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
-      "name": "⚠️ PLAYBACK UNCONFIRMED | North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal",
+      "name": "North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -6941,7 +6941,7 @@
         }
       ],
       "playback_verification": {
-        "status": "probe_failed",
+        "status": "unverified",
         "checked_at": "2026-12-05T04:43:00.130Z",
         "last_video_at": null,
         "reason": "network_error",
@@ -6953,7 +6953,7 @@
       "stream_id": 2066634,
       "extension": "ts",
       "original_name": "NFHS Network 3672: Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
-      "name": "⚠️ PLAYBACK UNCONFIRMED | Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal",
+      "name": "Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -6970,7 +6970,7 @@
         }
       ],
       "playback_verification": {
-        "status": "probe_failed",
+        "status": "unverified",
         "checked_at": "2026-12-05T04:42:52.222Z",
         "last_video_at": null,
         "reason": "network_error",
@@ -7632,7 +7632,7 @@
       "stream_id": 2066486,
       "extension": "ts",
       "original_name": "NFHS Network 3816: Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
-      "name": "⚠️ PLAYBACK UNCONFIRMED | Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal",
+      "name": "Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -7649,7 +7649,7 @@
         }
       ],
       "playback_verification": {
-        "status": "probe_failed",
+        "status": "unverified",
         "checked_at": "2026-12-05T04:42:52.130Z",
         "last_video_at": null,
         "reason": "network_error",
@@ -7996,7 +7996,7 @@
       "stream_id": 2066394,
       "extension": "ts",
       "original_name": "NFHS Network 3904: North Oconee High School vs. Cartersville High School Varsity Football @ 4 Dec 08:30 PM ET",
-      "name": "⚠️ PLAYBACK UNCONFIRMED | North Oconee High School vs. Cartersville High School Varsity Football",
+      "name": "North Oconee High School vs. Cartersville High School Varsity Football",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -8018,7 +8018,7 @@
         }
       ],
       "playback_verification": {
-        "status": "probe_failed",
+        "status": "unverified",
         "checked_at": "2026-12-05T04:43:00.223Z",
         "last_video_at": null,
         "reason": "network_error",
@@ -8557,7 +8557,7 @@
       ],
       "playback_verification": {
         "status": "probe_failed",
-        "checked_at": "2026-12-05T04:43:08.131Z",
+        "checked_at": "2026-12-05T05:27:20.608Z",
         "last_video_at": null,
         "reason": "network_error",
         "matchup_confirmed": false
@@ -9024,6 +9024,6 @@
       }
     }
   ],
-  "playback_checked_at": "2026-12-05T04:43:48.225Z",
+  "playback_checked_at": "2026-12-05T05:27:20.608Z",
   "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
 }
