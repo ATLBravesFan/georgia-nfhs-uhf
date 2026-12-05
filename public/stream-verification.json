@@ -1,6 +1,119 @@
 {
   "version": 1,
   "streams": {
+    "2065900": {
+      "original_name": "NFHS Network 4386: Community Christian School vs. Marietta High School 2026 OSSAA Football Semifinal @ 4 Dec 09:00 PM ET",
+      "last_checked_at": "2026-12-05T02:45:03.068Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2066394": {
+      "original_name": "NFHS Network 3904: North Oconee High School vs. Cartersville High School Varsity Football @ 4 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:02.455Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2066424": {
+      "original_name": "NFHS Network 3874: Telfair County High School vs. Bacon County High School Varsity Boys Basketball @ 4 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:01.385Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2066486": {
+      "original_name": "NFHS Network 3816: Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:00.736Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2066634": {
+      "original_name": "NFHS Network 3672: Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:01.734Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2066655": {
+      "original_name": "NFHS Network 3651: North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:02.014Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2067764": {
+      "original_name": "NFHS Network 2553: Horizon Christian Academy vs. Fideles Christian School Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:43.071Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067826": {
+      "original_name": "NFHS Network 2493: Johnson Ferry Christian Academy vs. The King's Academy Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:42.461Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067834": {
+      "original_name": "NFHS Network 2487: Furtah Preparatory School vs. Cristo Rey Atlanta Jesuit High School Varsity Boys Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:35.071Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067875": {
+      "original_name": "NFHS Network 2448: Salam High School vs. Saint Francis High School Junior Varsity Boys Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:34.459Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067911": {
+      "original_name": "NFHS Network 2414: Weddington High School vs. West Forsyth High School Junior Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:27.071Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068010": {
+      "original_name": "NFHS Network 2316: Mountain View High School vs. Ridgevue High School Freshman Girls Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:26.458Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068042": {
+      "original_name": "NFHS Network 2284: Community Christian School vs. Creekside Christian Academy Junior Varsity Boys Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:19.069Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068133": {
+      "original_name": "NFHS Network 2193: G.W. Long High School vs. Providence Christian School Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-05T02:45:18.458Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068164": {
+      "original_name": "NFHS Network 2162: Strong Rock Christian School vs. Tiftarea Academy Varsity Girls Basketball @ 4 Dec 07:15 PM ET",
+      "last_checked_at": "2026-12-05T02:45:11.068Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068650": {
+      "original_name": "NFHS Network 1679: Away vs. Warren County High School Junior Varsity Boys Wrestling @ 4 Dec 07:00 PM ET",
+      "last_checked_at": "2026-12-05T02:45:10.457Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
     "2069955": {
       "original_name": "NFHS Network 408: Thales Academy at Flowers Plantation vs. Friendship Christian School Middle School Girls Basketball @ 4 Dec 05:00 PM ET",
       "last_checked_at": "2026-12-04T23:30:30.209Z",
@@ -126,11 +239,11 @@
       "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-12-04T23:30:30.209Z",
+  "last_run_at": "2026-12-05T02:45:43.071Z",
   "last_run_checks": 16,
   "last_run_outcomes": {
-    "network_error": 2,
-    "http_error": 12,
-    "video_not_decodable": 2
+    "video_not_decodable": 5,
+    "http_error": 1,
+    "network_error": 10
   }
 }
