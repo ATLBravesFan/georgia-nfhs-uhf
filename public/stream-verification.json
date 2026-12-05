@@ -190,6 +190,119 @@
       "last_video_at": null,
       "consecutive_failures": 1
     },
+    "2068652": {
+      "original_name": "NFHS Network 1677: Lowndes High School vs. Coffee High School Varsity Boys And Girls Basketball @ 5 Dec 04:55 PM ET",
+      "last_checked_at": "2026-12-05T21:51:59.863Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2068831": {
+      "original_name": "NFHS Network 1504: Wheeler County High School vs. Bacon County High School Varsity Girls Basketball @ 5 Dec 04:00 PM ET",
+      "last_checked_at": "2026-12-05T21:51:58.543Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068890": {
+      "original_name": "NFHS Network 1447: Brooks County High School vs. Early County High School Varsity Girls Basketball @ 5 Dec 04:00 PM ET",
+      "last_checked_at": "2026-12-05T21:51:57.343Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068966": {
+      "original_name": "NFHS Network 1376: Upson-Lee High School vs. Valdosta High School Junior Varsity Boys Basketball @ 5 Dec 03:30 PM ET",
+      "last_checked_at": "2026-12-05T21:51:58.455Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2068990": {
+      "original_name": "NFHS Network 1353: Cook High School vs. Pierce County High School Junior Varsity Boys Basketball @ 5 Dec 03:30 PM ET",
+      "last_checked_at": "2026-12-05T21:51:50.455Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069241": {
+      "original_name": "NFHS Network 1106: TW Josey High School vs. Westside High School - Augusta Varsity Girls Basketball @ 5 Dec 03:00 PM ET",
+      "last_checked_at": "2026-12-05T21:52:32.438Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069243": {
+      "original_name": "NFHS Network 1104: South Effingham High School vs. Camden County High School Junior Varsity Boys And Girls Basketball @ 5 Dec 03:00 PM ET",
+      "last_checked_at": "2026-12-05T21:51:48.650Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069285": {
+      "original_name": "NFHS Network 1062: Darlington School vs. Christian Heritage School Varsity Girls Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:31.864Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069294": {
+      "original_name": "NFHS Network 1053: Quitman County High School vs. Stewart County High School Varsity Girls Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:30.545Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069298": {
+      "original_name": "NFHS Network 1049: St Francis High School vs. San Lorenzo Valley High School Varsity Boys Soccer @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:23.864Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069304": {
+      "original_name": "NFHS Network 1043: Brooks County High School vs. Early County High School Junior Varsity Boys Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:51:55.273Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069308": {
+      "original_name": "NFHS Network 1039: New Manchester High School vs. Cartersville High School Junior Varsity Boys Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:22.545Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069325": {
+      "original_name": "NFHS Network 1022: Cresset Christian Academy vs. Chapel Hill High School Varsity Boys Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:15.864Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069327": {
+      "original_name": "NFHS Network 1020: Johnson High School vs. Richmond Hill High School Junior Varsity Boys Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:14.545Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069336": {
+      "original_name": "NFHS Network 1011: Oak Mountain Academy vs. Carrollton High School Junior Varsity Boys Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:07.864Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2069342": {
+      "original_name": "NFHS Network 1005: Soquel High School vs. St Francis High School Freshman Boys Basketball @ 5 Dec 02:30 PM ET",
+      "last_checked_at": "2026-12-05T21:52:06.544Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
     "2069955": {
       "original_name": "NFHS Network 408: Thales Academy at Flowers Plantation vs. Friendship Christian School Middle School Girls Basketball @ 4 Dec 05:00 PM ET",
       "last_checked_at": "2026-12-04T23:30:30.209Z",
@@ -315,9 +428,11 @@
       "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-12-05T05:27:20.608Z",
-  "last_run_checks": 1,
+  "last_run_at": "2026-12-05T21:52:32.438Z",
+  "last_run_checks": 16,
   "last_run_outcomes": {
-    "network_error": 1
+    "video_not_decodable": 5,
+    "network_error": 10,
+    "http_error": 1
   }
 }
