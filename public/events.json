@@ -6924,7 +6924,7 @@
       "stream_id": 2066655,
       "extension": "ts",
       "original_name": "NFHS Network 3651: North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
-      "name": "North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal",
+      "name": "⚠️ PLAYBACK UNCONFIRMED | North Oconee High School vs. Cartersville High School 2026 GHSA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -6941,10 +6941,10 @@
         }
       ],
       "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-05T02:45:02.014Z",
+        "status": "probe_failed",
+        "checked_at": "2026-12-05T04:43:00.130Z",
         "last_video_at": null,
-        "reason": "http_error",
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -6953,7 +6953,7 @@
       "stream_id": 2066634,
       "extension": "ts",
       "original_name": "NFHS Network 3672: Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
-      "name": "Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal",
+      "name": "⚠️ PLAYBACK UNCONFIRMED | Emanuel County Institute vs. Johnson County High School 2026 GHSA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -6970,10 +6970,10 @@
         }
       ],
       "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-05T02:45:01.734Z",
+        "status": "probe_failed",
+        "checked_at": "2026-12-05T04:42:52.222Z",
         "last_video_at": null,
-        "reason": "video_not_decodable",
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -7632,7 +7632,7 @@
       "stream_id": 2066486,
       "extension": "ts",
       "original_name": "NFHS Network 3816: Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal @ 4 Dec 08:30 PM ET",
-      "name": "Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal",
+      "name": "⚠️ PLAYBACK UNCONFIRMED | Coffee High School vs. Thomas County Central High School 2026 GHSA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -7649,10 +7649,10 @@
         }
       ],
       "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-05T02:45:00.736Z",
+        "status": "probe_failed",
+        "checked_at": "2026-12-05T04:42:52.130Z",
         "last_video_at": null,
-        "reason": "video_not_decodable",
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -7996,7 +7996,7 @@
       "stream_id": 2066394,
       "extension": "ts",
       "original_name": "NFHS Network 3904: North Oconee High School vs. Cartersville High School Varsity Football @ 4 Dec 08:30 PM ET",
-      "name": "North Oconee High School vs. Cartersville High School Varsity Football",
+      "name": "⚠️ PLAYBACK UNCONFIRMED | North Oconee High School vs. Cartersville High School Varsity Football",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T20:30:00.000-05:00",
       "stop": "2026-12-05T00:00:00.000-05:00",
@@ -8018,10 +8018,10 @@
         }
       ],
       "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-05T02:45:02.455Z",
+        "status": "probe_failed",
+        "checked_at": "2026-12-05T04:43:00.223Z",
         "last_video_at": null,
-        "reason": "video_not_decodable",
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8539,7 +8539,7 @@
       "stream_id": 2065900,
       "extension": "ts",
       "original_name": "NFHS Network 4386: Community Christian School vs. Marietta High School 2026 OSSAA Football Semifinal @ 4 Dec 09:00 PM ET",
-      "name": "Community Christian School vs. Marietta High School 2026 OSSAA Football Semifinal",
+      "name": "⚠️ PLAYBACK UNCONFIRMED | Community Christian School vs. Marietta High School 2026 OSSAA Football Semifinal",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
       "start": "2026-12-04T21:00:00.000-05:00",
       "stop": "2026-12-05T00:30:00.000-05:00",
@@ -8556,10 +8556,10 @@
         }
       ],
       "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-05T02:45:03.068Z",
+        "status": "probe_failed",
+        "checked_at": "2026-12-05T04:43:08.131Z",
         "last_video_at": null,
-        "reason": "video_not_decodable",
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8615,9 +8615,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:08.223Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8644,9 +8644,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:16.132Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8673,9 +8673,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:16.223Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8702,9 +8702,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:24.132Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8731,9 +8731,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:24.224Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8765,9 +8765,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:32.133Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8799,9 +8799,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:32.224Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8828,9 +8828,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:40.133Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8857,9 +8857,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:40.225Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8891,9 +8891,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:48.135Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -8920,9 +8920,9 @@
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": null,
+        "checked_at": "2026-12-05T04:43:48.225Z",
         "last_video_at": null,
-        "reason": null,
+        "reason": "network_error",
         "matchup_confirmed": false
       }
     },
@@ -9024,6 +9024,6 @@
       }
     }
   ],
-  "playback_checked_at": "2026-12-05T02:45:43.071Z",
+  "playback_checked_at": "2026-12-05T04:43:48.225Z",
   "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
 }
