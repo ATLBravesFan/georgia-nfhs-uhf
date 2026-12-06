@@ -120,12 +120,63 @@
       "last_video_at": null,
       "consecutive_failures": 2
     },
+    "2067681": {
+      "original_name": "NFHS Network 2636: Southeast Bulloch High School vs. Bryan County High School Varsity Boys Basketball @ 5 Dec 09:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:43.243Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067753": {
+      "original_name": "NFHS Network 2564: Valor Christian vs. Cherry Creek 2026 CHSAA 5A Football Championship @ 5 Dec 09:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:04.998Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
     "2067764": {
       "original_name": "NFHS Network 2553: Horizon Christian Academy vs. Fideles Christian School Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
       "last_checked_at": "2026-12-05T02:45:43.071Z",
       "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
+    },
+    "2067776": {
+      "original_name": "NFHS Network 2541: Eagle's Landing Christian Academy vs. Hillgrove High School Varsity Boys Basketball @ 5 Dec 09:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:48.403Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067793": {
+      "original_name": "NFHS Network 2524: Houston Academy vs. Providence Christian School Varsity Boys Basketball @ 5 Dec 09:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:41.262Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067804": {
+      "original_name": "NFHS Network 2514: St. John Bosco Academy vs. Nezperce High School Junior Varsity Boys Basketball @ 5 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:40.402Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067809": {
+      "original_name": "NFHS Network 2509: Grace Christian Academy vs. Bradley Central High School Varsity Boys Basketball @ 5 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:33.261Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2067822": {
+      "original_name": "NFHS Network 2497: Terrell County High School vs. Dougherty Comprehensive High School Varsity Boys Basketball @ 5 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:32.402Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
     },
     "2067826": {
       "original_name": "NFHS Network 2493: Johnson Ferry Christian Academy vs. The King's Academy Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
@@ -141,6 +192,28 @@
       "last_video_at": null,
       "consecutive_failures": 1
     },
+    "2067846": {
+      "original_name": "NFHS Network 2475: Macon County High School vs. Randolph Clay High School Varsity Boys Basketball @ 5 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:31.943Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067865": {
+      "original_name": "NFHS Network 2458: Northgate High School vs. Lithia Springs High School Varsity Boys Basketball @ 5 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:30.773Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067871": {
+      "original_name": "NFHS Network 2452: Putnam County High School vs. Jones County High School Varsity Boys Basketball @ 5 Dec 08:15 PM ET",
+      "last_checked_at": "2026-12-06T02:55:23.943Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
     "2067875": {
       "original_name": "NFHS Network 2448: Salam High School vs. Saint Francis High School Junior Varsity Boys Basketball @ 4 Dec 07:30 PM ET",
       "last_checked_at": "2026-12-05T02:45:34.459Z",
@@ -148,9 +221,53 @@
       "last_video_at": null,
       "consecutive_failures": 1
     },
+    "2067889": {
+      "original_name": "NFHS Network 2435: Owen County High School vs. Marion County High School Varsity Boys Basketball @ 5 Dec 08:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:22.773Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067895": {
+      "original_name": "NFHS Network 2429: Collins Hill High School vs. Alexander High School Varsity Girls Basketball @ 5 Dec 08:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:22.327Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
     "2067911": {
       "original_name": "NFHS Network 2414: Weddington High School vs. West Forsyth High School Junior Varsity Girls Basketball @ 4 Dec 07:30 PM ET",
       "last_checked_at": "2026-12-05T02:45:27.071Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067937": {
+      "original_name": "NFHS Network 2389: Westlake High School vs. Howard High School Varsity Football @ 5 Dec 08:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:06.324Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2067944": {
+      "original_name": "NFHS Network 2382: Southeast Bulloch High School vs. Bryan County High School Varsity Girls Basketball @ 5 Dec 08:00 PM ET",
+      "last_checked_at": "2026-12-06T02:55:14.772Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 502
+    },
+    "2067976": {
+      "original_name": "NFHS Network 2350: Westminster Christian Academy vs. Oakman High School Varsity Girls Basketball @ 5 Dec 07:45 PM ET",
+      "last_checked_at": "2026-12-06T02:55:14.325Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067993": {
+      "original_name": "NFHS Network 2333: Houston Academy vs. Providence Christian School Varsity Girls Basketball @ 5 Dec 07:30 PM ET",
+      "last_checked_at": "2026-12-06T02:55:13.000Z",
       "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
@@ -428,11 +545,11 @@
       "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-12-05T21:52:32.438Z",
+  "last_run_at": "2026-12-06T02:55:48.403Z",
   "last_run_checks": 16,
   "last_run_outcomes": {
-    "video_not_decodable": 5,
-    "network_error": 10,
-    "http_error": 1
+    "video_not_decodable": 2,
+    "http_error": 5,
+    "network_error": 9
   }
 }
