@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T19:43:47.563-05:00",
+  "generated_at": "2026-12-07T19:56:18.338-05:00",
   "eastern_date": "2026-12-07",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
   "total_georgia_matches_found": 84,
-  "georgia_channel_count": 83,
-  "currently_live_estimate": 53,
-  "upcoming_next_7_days": 23,
-  "completed_today_but_still_visible": 1,
+  "georgia_channel_count": 76,
+  "currently_live_estimate": 52,
+  "upcoming_next_7_days": 22,
+  "completed_today_but_still_visible": 8,
   "placeholder_active": false,
   "directory_sources": {
     "GHSA": {
@@ -27,93 +27,6 @@
   "school_name_count": 662,
   "channels": [
     {
-      "id": "ga-nfhs-2070310",
-      "stream_id": 2070310,
-      "extension": "ts",
-      "original_name": "NFHS Network 55: Westminster Schools of Augusta vs. Augusta Preparatory Day School Middle School Boys And Girls Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Westminster Schools of Augusta vs. Augusta Preparatory Day School Middle School Boys And Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Westminster Schools of Augusta",
-        "Augusta Preparatory Day School Middle School Boys And"
-      ],
-      "matched_schools": [
-        {
-          "team": "Westminster Schools of Augusta",
-          "core": "westminster schools of augusta",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070306",
-      "stream_id": 2070306,
-      "extension": "ts",
-      "original_name": "NFHS Network 59: Alleluia Community School vs. Curtis Baptist School Middle School Girls Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Alleluia Community School vs. Curtis Baptist School Middle School Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Alleluia Community School",
-        "Curtis Baptist School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Alleluia Community School",
-          "core": "alleluia community",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070304",
-      "stream_id": 2070304,
-      "extension": "ts",
-      "original_name": "NFHS Network 61: Cornerstone Preparatory Academy vs. The Walker School Middle School Boys And Girls Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Cornerstone Preparatory Academy vs. The Walker School Middle School Boys And Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Cornerstone Preparatory Academy",
-        "The Walker School Middle School Boys And"
-      ],
-      "matched_schools": [
-        {
-          "team": "Cornerstone Preparatory Academy",
-          "core": "cornerstone preparatory academy",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
       "id": "ga-nfhs-2070276",
       "stream_id": 2070276,
       "extension": "ts",
@@ -131,132 +44,6 @@
         {
           "team": "St. Paul Lutheran School",
           "core": "st paul lutheran",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070267",
-      "stream_id": 2070267,
-      "extension": "ts",
-      "original_name": "NFHS Network 96: Bryan County Middle School vs. Emanuel County Institute Middle School Boys And Girls Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Bryan County Middle School vs. Emanuel County Institute Middle School Boys And Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Bryan County",
-        "Emanuel County Institute Middle School Boys And"
-      ],
-      "matched_schools": [
-        {
-          "team": "Bryan County",
-          "core": "bryan county",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070261",
-      "stream_id": 2070261,
-      "extension": "ts",
-      "original_name": "NFHS Network 102: Westchester Country Day School vs. Salem Christian School Junior Varsity Boys Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Westchester Country Day School vs. Salem Christian School Junior Varsity Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Westchester Country Day School",
-        "Salem Christian School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Salem Christian School",
-          "core": "salem christian",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070253",
-      "stream_id": 2070253,
-      "extension": "ts",
-      "original_name": "NFHS Network 110: Creekside Christian Academy vs. Young Americans Christian School Middle School Girls Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Creekside Christian Academy vs. Young Americans Christian School Middle School Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Creekside Christian Academy",
-        "Young Americans Christian School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Creekside Christian Academy",
-          "core": "creekside christian academy",
-          "confidence": 2
-        },
-        {
-          "team": "Young Americans Christian School",
-          "core": "young americans christian",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070219",
-      "stream_id": 2070219,
-      "extension": "ts",
-      "original_name": "NFHS Network 144: Lakeview Academy vs. Sugar Hill Christian Academy Middle School Boys Basketball @ 7 Dec 05:00 PM ET",
-      "name": "Lakeview Academy vs. Sugar Hill Christian Academy Middle School Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-07T17:00:00.000-05:00",
-      "stop": "2026-12-07T19:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Lakeview Academy",
-        "Sugar Hill Christian Academy"
-      ],
-      "matched_schools": [
-        {
-          "team": "Lakeview Academy",
-          "core": "lakeview academy",
-          "confidence": 2
-        },
-        {
-          "team": "Sugar Hill Christian Academy",
-          "core": "sugar hill christian academy",
           "confidence": 2
         }
       ],
