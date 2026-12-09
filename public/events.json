@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T17:27:57.076-05:00",
+  "generated_at": "2026-12-08T19:25:13.310-05:00",
   "eastern_date": "2026-12-08",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
-  "total_georgia_matches_found": 345,
-  "georgia_channel_count": 341,
-  "currently_live_estimate": 24,
-  "upcoming_next_7_days": 317,
-  "completed_today_but_still_visible": 4,
+  "total_georgia_matches_found": 374,
+  "georgia_channel_count": 366,
+  "currently_live_estimate": 224,
+  "upcoming_next_7_days": 141,
+  "completed_today_but_still_visible": 8,
   "placeholder_active": false,
   "directory_sources": {
     "GHSA": {
@@ -16,74 +16,16 @@
       "count": 457
     },
     "GIAA": {
-      "ok": false,
-      "error": "503 Service Unavailable"
+      "ok": true,
+      "count": 79
     },
     "GAPPS": {
       "ok": true,
       "count": 143
     }
   },
-  "school_name_count": 609,
+  "school_name_count": 662,
   "channels": [
-    {
-      "id": "ga-nfhs-2070351",
-      "stream_id": 2070351,
-      "extension": "ts",
-      "original_name": "NFHS Network 14: Pace Academy vs. Columbus 2026 GHSA Div 2 Girls Flag Football Championship @ 8 Dec 02:00 PM ET",
-      "name": "Pace Academy vs. Columbus 2026 GHSA Div 2 Girls Flag Football Championship",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-08T14:00:00.000-05:00",
-      "stop": "2026-12-08T17:30:00.000-05:00",
-      "sport": "Flag Football",
-      "teams": [
-        "Pace Academy",
-        "Columbus 2026 GHSA Div 2 Girls Flag Football Championship"
-      ],
-      "matched_schools": [
-        {
-          "team": "Pace Academy",
-          "core": "pace academy",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-08T22:09:39.410Z",
-        "last_video_at": null,
-        "reason": "network_error",
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070340",
-      "stream_id": 2070340,
-      "extension": "ts",
-      "original_name": "NFHS Network 25: Salem Christian High School vs. Bethlehem Christian School Middle School Boys And Girls Basketball @ 8 Dec 04:00 PM ET",
-      "name": "Salem Christian High School vs. Bethlehem Christian School Middle School Boys And Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-08T16:00:00.000-05:00",
-      "stop": "2026-12-08T18:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Salem Christian High School",
-        "Bethlehem Christian School Middle School Boys And"
-      ],
-      "matched_schools": [
-        {
-          "team": "Salem Christian High School",
-          "core": "salem christian",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-08T22:09:40.334Z",
-        "last_video_at": null,
-        "reason": "http_error",
-        "matchup_confirmed": false
-      }
-    },
     {
       "id": "ga-nfhs-2070338",
       "stream_id": 2070338,
@@ -110,74 +52,6 @@
         "checked_at": "2026-12-08T22:09:39.708Z",
         "last_video_at": null,
         "reason": "network_error",
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070332",
-      "stream_id": 2070332,
-      "extension": "ts",
-      "original_name": "NFHS Network 33: Meadowcreek High School vs. Archer High School Freshman Boys Basketball @ 8 Dec 04:00 PM ET",
-      "name": "Meadowcreek High School vs. Archer High School Freshman Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-08T16:00:00.000-05:00",
-      "stop": "2026-12-08T18:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Meadowcreek High School",
-        "Archer High School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Meadowcreek High School",
-          "core": "meadowcreek",
-          "confidence": 1
-        },
-        {
-          "team": "Archer High School",
-          "core": "archer",
-          "confidence": 1
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-08T22:09:40.612Z",
-        "last_video_at": null,
-        "reason": "http_error",
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2070320",
-      "stream_id": 2070320,
-      "extension": "ts",
-      "original_name": "NFHS Network 45: Glynn Academy vs. Richmond Hill High School Junior Varsity Girls Basketball @ 8 Dec 04:30 PM ET",
-      "name": "Glynn Academy vs. Richmond Hill High School Junior Varsity Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-08T16:30:00.000-05:00",
-      "stop": "2026-12-08T19:00:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Glynn Academy",
-        "Richmond Hill High School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Glynn Academy",
-          "core": "glynn academy",
-          "confidence": 2
-        },
-        {
-          "team": "Richmond Hill High School",
-          "core": "richmond hill",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-08T22:09:41.145Z",
-        "last_video_at": null,
-        "reason": "http_error",
         "matchup_confirmed": false
       }
     },
@@ -458,6 +332,64 @@
       }
     },
     {
+      "id": "ga-nfhs-2070171",
+      "stream_id": 2070171,
+      "extension": "ts",
+      "original_name": "NFHS Network 192: Windsor Academy vs. Fullington Academy Middle School Boys And Girls Basketball @ 8 Dec 05:00 PM ET",
+      "name": "Windsor Academy vs. Fullington Academy Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:00:00.000-05:00",
+      "stop": "2026-12-08T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Windsor Academy",
+        "Fullington Academy Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Windsor Academy",
+          "core": "windsor academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070162",
+      "stream_id": 2070162,
+      "extension": "ts",
+      "original_name": "NFHS Network 201: Atlanta Jewish Academy vs. St. Martin's Episcopal Middle School Boys Basketball @ 8 Dec 05:00 PM ET",
+      "name": "Atlanta Jewish Academy vs. St. Martin's Episcopal Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:00:00.000-05:00",
+      "stop": "2026-12-08T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Atlanta Jewish Academy",
+        "St. Martin's Episcopal"
+      ],
+      "matched_schools": [
+        {
+          "team": "Atlanta Jewish Academy",
+          "core": "atlanta jewish academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2070143",
       "stream_id": 2070143,
       "extension": "ts",
@@ -475,6 +407,40 @@
         {
           "team": "St. Paul Lutheran School",
           "core": "st paul lutheran",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070127",
+      "stream_id": 2070127,
+      "extension": "ts",
+      "original_name": "NFHS Network 236: Thomas Jefferson Academy vs. Robert Toombs Christian Academy Middle School Girls Basketball @ 8 Dec 05:00 PM ET",
+      "name": "Thomas Jefferson Academy vs. Robert Toombs Christian Academy Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:00:00.000-05:00",
+      "stop": "2026-12-08T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Thomas Jefferson Academy",
+        "Robert Toombs Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Thomas Jefferson Academy",
+          "core": "thomas jefferson academy",
+          "confidence": 2
+        },
+        {
+          "team": "Robert Toombs Christian Academy",
+          "core": "robert toombs christian academy",
           "confidence": 2
         }
       ],
@@ -537,6 +503,35 @@
         {
           "team": "Harvester Christian Academy",
           "core": "harvester christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070066",
+      "stream_id": 2070066,
+      "extension": "ts",
+      "original_name": "NFHS Network 297: Northside Christian Academy vs. Westminster Schools of Augusta Junior Varsity Girls Basketball @ 8 Dec 05:00 PM ET",
+      "name": "Northside Christian Academy vs. Westminster Schools of Augusta Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:00:00.000-05:00",
+      "stop": "2026-12-08T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Northside Christian Academy",
+        "Westminster Schools of Augusta"
+      ],
+      "matched_schools": [
+        {
+          "team": "Westminster Schools of Augusta",
+          "core": "westminster schools of augusta",
           "confidence": 2
         }
       ],
@@ -666,6 +661,11 @@
       ],
       "matched_schools": [
         {
+          "team": "Cristo Rey Atlanta Jesuit High School",
+          "core": "cristo rey atlanta jesuit",
+          "confidence": 2
+        },
+        {
           "team": "Heritage Prep School",
           "core": "heritage prep",
           "confidence": 2
@@ -728,6 +728,11 @@
         "Westminster Christian Academy"
       ],
       "matched_schools": [
+        {
+          "team": "Strong Rock Christian School",
+          "core": "strong rock christian",
+          "confidence": 2
+        },
         {
           "team": "Westminster Christian Academy",
           "core": "westminster christian academy",
@@ -857,6 +862,40 @@
         {
           "team": "Providence Christian Academy",
           "core": "providence christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070004",
+      "stream_id": 2070004,
+      "extension": "ts",
+      "original_name": "NFHS Network 359: Bulloch Academy vs. Augusta Preparatory Day School Junior Varsity Boys Basketball @ 8 Dec 05:30 PM ET",
+      "name": "Bulloch Academy vs. Augusta Preparatory Day School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:30:00.000-05:00",
+      "stop": "2026-12-08T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Bulloch Academy",
+        "Augusta Preparatory Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Bulloch Academy",
+          "core": "bulloch academy",
+          "confidence": 2
+        },
+        {
+          "team": "Augusta Preparatory Day School",
+          "core": "augusta preparatory day",
           "confidence": 2
         }
       ],
@@ -2019,6 +2058,40 @@
       }
     },
     {
+      "id": "ga-nfhs-2069793",
+      "stream_id": 2069793,
+      "extension": "ts",
+      "original_name": "NFHS Network 565: Furtah Preparatory School vs. St Mary's Academy Junior Varsity Boys Basketball @ 8 Dec 05:30 PM ET",
+      "name": "Furtah Preparatory School vs. St Mary's Academy Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:30:00.000-05:00",
+      "stop": "2026-12-08T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Furtah Preparatory School",
+        "St Mary's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Furtah Preparatory School",
+          "core": "furtah preparatory",
+          "confidence": 2
+        },
+        {
+          "team": "St Mary's Academy",
+          "core": "st mary s academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2069791",
       "stream_id": 2069791,
       "extension": "ts",
@@ -2169,6 +2242,35 @@
       }
     },
     {
+      "id": "ga-nfhs-2069770",
+      "stream_id": 2069770,
+      "extension": "ts",
+      "original_name": "NFHS Network 586: Westfield Academy vs. First Presbyterian Day School Junior Varsity Boys Basketball @ 8 Dec 05:45 PM ET",
+      "name": "Westfield Academy vs. First Presbyterian Day School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T17:45:00.000-05:00",
+      "stop": "2026-12-08T20:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Westfield Academy",
+        "First Presbyterian Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "First Presbyterian Day School",
+          "core": "first presbyterian day",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2069736",
       "stream_id": 2069736,
       "extension": "ts",
@@ -2186,6 +2288,35 @@
         {
           "team": "Loganville Christian Academy",
           "core": "loganville christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069723",
+      "stream_id": 2069723,
+      "extension": "ts",
+      "original_name": "NFHS Network 630: Northside Christian Academy vs. Westminster Schools of Augusta Junior Varsity Boys Basketball @ 8 Dec 06:00 PM ET",
+      "name": "Northside Christian Academy vs. Westminster Schools of Augusta Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T18:00:00.000-05:00",
+      "stop": "2026-12-08T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Northside Christian Academy",
+        "Westminster Schools of Augusta"
+      ],
+      "matched_schools": [
+        {
+          "team": "Westminster Schools of Augusta",
+          "core": "westminster schools of augusta",
           "confidence": 2
         }
       ],
@@ -3011,6 +3142,11 @@
       ],
       "matched_schools": [
         {
+          "team": "Strong Rock Christian School",
+          "core": "strong rock christian",
+          "confidence": 2
+        },
+        {
           "team": "Westminster Christian Academy",
           "core": "westminster christian academy",
           "confidence": 2
@@ -3548,6 +3684,35 @@
       }
     },
     {
+      "id": "ga-nfhs-2068794",
+      "stream_id": 2068794,
+      "extension": "ts",
+      "original_name": "NFHS Network 1541: Cristo Rey Atlanta Jesuit High School vs. Heritage Prep School Varsity Boys And Girls Basketball @ 8 Dec 06:45 PM ET",
+      "name": "Cristo Rey Atlanta Jesuit High School vs. Heritage Prep School Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T18:45:00.000-05:00",
+      "stop": "2026-12-08T21:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Cristo Rey Atlanta Jesuit High School",
+        "Heritage Prep School Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Cristo Rey Atlanta Jesuit High School",
+          "core": "cristo rey atlanta jesuit",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2068780",
       "stream_id": 2068780,
       "extension": "ts",
@@ -3794,6 +3959,11 @@
           "team": "Salem Christian High School",
           "core": "salem christian",
           "confidence": 2
+        },
+        {
+          "team": "Bethlehem Christian School",
+          "core": "bethlehem christian",
+          "confidence": 1
         }
       ],
       "playback_verification": {
@@ -4221,6 +4391,69 @@
           "team": "Appling County High School",
           "core": "appling county",
           "confidence": 3
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068623",
+      "stream_id": 2068623,
+      "extension": "ts",
+      "original_name": "NFHS Network 1705: Windsor Academy vs. Fullington Academy Varsity Boys And Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Windsor Academy vs. Fullington Academy Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Windsor Academy",
+        "Fullington Academy Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Windsor Academy",
+          "core": "windsor academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068612",
+      "stream_id": 2068612,
+      "extension": "ts",
+      "original_name": "NFHS Network 1716: St. Andrew's School vs. Memorial Day School Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "St. Andrew's School vs. Memorial Day School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "St. Andrew's School",
+        "Memorial Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "St. Andrew's School",
+          "core": "st andrew s",
+          "confidence": 2
+        },
+        {
+          "team": "Memorial Day School",
+          "core": "memorial day",
+          "confidence": 2
         }
       ],
       "playback_verification": {
@@ -4765,6 +4998,40 @@
       }
     },
     {
+      "id": "ga-nfhs-2068452",
+      "stream_id": 2068452,
+      "extension": "ts",
+      "original_name": "NFHS Network 1875: Furtah Preparatory School vs. St Mary's Academy Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Furtah Preparatory School vs. St Mary's Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Furtah Preparatory School",
+        "St Mary's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Furtah Preparatory School",
+          "core": "furtah preparatory",
+          "confidence": 2
+        },
+        {
+          "team": "St Mary's Academy",
+          "core": "st mary s academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2068451",
       "stream_id": 2068451,
       "extension": "ts",
@@ -4959,6 +5226,40 @@
       }
     },
     {
+      "id": "ga-nfhs-2068411",
+      "stream_id": 2068411,
+      "extension": "ts",
+      "original_name": "NFHS Network 1915: Gatewood Schools vs. Central Fellowship Christian Academy Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Gatewood Schools vs. Central Fellowship Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Gatewood Schools",
+        "Central Fellowship Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Gatewood Schools",
+          "core": "gatewood schools",
+          "confidence": 2
+        },
+        {
+          "team": "Central Fellowship Christian Academy",
+          "core": "central fellowship christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2068400",
       "stream_id": 2068400,
       "extension": "ts",
@@ -4977,6 +5278,74 @@
           "team": "North Forsyth High School",
           "core": "north forsyth",
           "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068388",
+      "stream_id": 2068388,
+      "extension": "ts",
+      "original_name": "NFHS Network 1938: Bulloch Academy vs. Augusta Preparatory Day School Varsity Boys Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Bulloch Academy vs. Augusta Preparatory Day School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Bulloch Academy",
+        "Augusta Preparatory Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Bulloch Academy",
+          "core": "bulloch academy",
+          "confidence": 2
+        },
+        {
+          "team": "Augusta Preparatory Day School",
+          "core": "augusta preparatory day",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068383",
+      "stream_id": 2068383,
+      "extension": "ts",
+      "original_name": "NFHS Network 1943: John Milledge Academy vs. Trinity Christian School Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "John Milledge Academy vs. Trinity Christian School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "John Milledge Academy",
+        "Trinity Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "John Milledge Academy",
+          "core": "john milledge academy",
+          "confidence": 2
+        },
+        {
+          "team": "Trinity Christian School",
+          "core": "trinity christian",
+          "confidence": 1
         }
       ],
       "playback_verification": {
@@ -5617,6 +5986,11 @@
           "team": "Flint River Academy",
           "core": "flint river academy",
           "confidence": 2
+        },
+        {
+          "team": "Brookstone School",
+          "core": "brookstone",
+          "confidence": 1
         }
       ],
       "playback_verification": {
@@ -5844,6 +6218,40 @@
         {
           "team": "Woodville-Tompkins High School",
           "core": "woodville tompkins",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068162",
+      "stream_id": 2068162,
+      "extension": "ts",
+      "original_name": "NFHS Network 2164: Stratford Academy vs. Piedmont Academy Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Stratford Academy vs. Piedmont Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Stratford Academy",
+        "Piedmont Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Stratford Academy",
+          "core": "stratford academy",
+          "confidence": 2
+        },
+        {
+          "team": "Piedmont Academy",
+          "core": "piedmont academy",
           "confidence": 2
         }
       ],
@@ -6307,6 +6715,69 @@
       }
     },
     {
+      "id": "ga-nfhs-2068034",
+      "stream_id": 2068034,
+      "extension": "ts",
+      "original_name": "NFHS Network 2292: Thomas Jefferson Academy vs. Robert Toombs Christian Academy Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Thomas Jefferson Academy vs. Robert Toombs Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Thomas Jefferson Academy",
+        "Robert Toombs Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Thomas Jefferson Academy",
+          "core": "thomas jefferson academy",
+          "confidence": 2
+        },
+        {
+          "team": "Robert Toombs Christian Academy",
+          "core": "robert toombs christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068029",
+      "stream_id": 2068029,
+      "extension": "ts",
+      "original_name": "NFHS Network 2297: Northside Christian Academy vs. Westminster Schools of Augusta Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Northside Christian Academy vs. Westminster Schools of Augusta Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Northside Christian Academy",
+        "Westminster Schools of Augusta"
+      ],
+      "matched_schools": [
+        {
+          "team": "Westminster Schools of Augusta",
+          "core": "westminster schools of augusta",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2068018",
       "stream_id": 2068018,
       "extension": "ts",
@@ -6329,6 +6800,35 @@
         {
           "team": "Dooly County High School",
           "core": "dooly county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067997",
+      "stream_id": 2067997,
+      "extension": "ts",
+      "original_name": "NFHS Network 2329: Westfield Academy vs. First Presbyterian Day School Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Westfield Academy vs. First Presbyterian Day School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Westfield Academy",
+        "First Presbyterian Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "First Presbyterian Day School",
+          "core": "first presbyterian day",
           "confidence": 2
         }
       ],
@@ -6422,6 +6922,34 @@
           "team": "Roswell High School",
           "core": "roswell",
           "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067908",
+      "stream_id": 2067908,
+      "extension": "ts",
+      "original_name": "NFHS Network 2417: Crisp Academy Varsity Girls Basketball @ 8 Dec 07:00 PM ET",
+      "name": "Crisp Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:00:00.000-05:00",
+      "stop": "2026-12-08T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Crisp Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Crisp Academy",
+          "core": "crisp academy",
+          "confidence": 2
         }
       ],
       "playback_verification": {
@@ -6607,6 +7135,11 @@
         "Sherwood Christian Academy"
       ],
       "matched_schools": [
+        {
+          "team": "Terrell Academy",
+          "core": "terrell academy",
+          "confidence": 2
+        },
         {
           "team": "Sherwood Christian Academy",
           "core": "sherwood christian academy",
@@ -6852,6 +7385,35 @@
         {
           "team": "Marion County High School",
           "core": "marion county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067565",
+      "stream_id": 2067565,
+      "extension": "ts",
+      "original_name": "NFHS Network 2748: Portal Middle High School vs. Bulloch Academy Varsity Girls Basketball @ 8 Dec 07:30 PM ET",
+      "name": "Portal Middle High School vs. Bulloch Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T19:30:00.000-05:00",
+      "stop": "2026-12-08T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Portal Middle High School",
+        "Bulloch Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Bulloch Academy",
+          "core": "bulloch academy",
           "confidence": 2
         }
       ],
@@ -7953,6 +8515,35 @@
       }
     },
     {
+      "id": "ga-nfhs-2066500",
+      "stream_id": 2066500,
+      "extension": "ts",
+      "original_name": "NFHS Network 3803: Beaverton High School vs. St. Mary's Academy Freshman Girls Basketball @ 8 Dec 08:00 PM ET",
+      "name": "Beaverton High School vs. St. Mary's Academy Freshman Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:00:00.000-05:00",
+      "stop": "2026-12-08T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Beaverton High School",
+        "St. Mary's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "St. Mary's Academy",
+          "core": "st mary s academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2066487",
       "stream_id": 2066487,
       "extension": "ts",
@@ -8241,6 +8832,34 @@
         {
           "team": "Warren County High School",
           "core": "warren county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066313",
+      "stream_id": 2066313,
+      "extension": "ts",
+      "original_name": "NFHS Network 3985: Crisp Academy Varsity Boys Basketball @ 8 Dec 08:00 PM ET",
+      "name": "Crisp Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:00:00.000-05:00",
+      "stop": "2026-12-08T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Crisp Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Crisp Academy",
+          "core": "crisp academy",
           "confidence": 2
         }
       ],
@@ -8762,6 +9381,40 @@
       }
     },
     {
+      "id": "ga-nfhs-2066073",
+      "stream_id": 2066073,
+      "extension": "ts",
+      "original_name": "NFHS Network 4214: Gatewood Schools vs. Central Fellowship Christian Academy Varsity Boys Basketball @ 8 Dec 08:30 PM ET",
+      "name": "Gatewood Schools vs. Central Fellowship Christian Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:30:00.000-05:00",
+      "stop": "2026-12-08T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Gatewood Schools",
+        "Central Fellowship Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Gatewood Schools",
+          "core": "gatewood schools",
+          "confidence": 2
+        },
+        {
+          "team": "Central Fellowship Christian Academy",
+          "core": "central fellowship christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2066065",
       "stream_id": 2066065,
       "extension": "ts",
@@ -8810,6 +9463,11 @@
         "South Effingham High School"
       ],
       "matched_schools": [
+        {
+          "team": "St. Andrew's School",
+          "core": "st andrew s",
+          "confidence": 2
+        },
         {
           "team": "South Effingham High School",
           "core": "south effingham",
@@ -9009,6 +9667,35 @@
       }
     },
     {
+      "id": "ga-nfhs-2066020",
+      "stream_id": 2066020,
+      "extension": "ts",
+      "original_name": "NFHS Network 4267: Holy Spirit Preparatory Academy vs. Atlanta Jewish Academy Varsity Boys Basketball @ 8 Dec 08:30 PM ET",
+      "name": "Holy Spirit Preparatory Academy vs. Atlanta Jewish Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:30:00.000-05:00",
+      "stop": "2026-12-08T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Holy Spirit Preparatory Academy",
+        "Atlanta Jewish Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Atlanta Jewish Academy",
+          "core": "atlanta jewish academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2066016",
       "stream_id": 2066016,
       "extension": "ts",
@@ -9091,6 +9778,11 @@
         "Westminster Christian Academy"
       ],
       "matched_schools": [
+        {
+          "team": "Strong Rock Christian School",
+          "core": "strong rock christian",
+          "confidence": 2
+        },
         {
           "team": "Westminster Christian Academy",
           "core": "westminster christian academy",
@@ -9436,6 +10128,40 @@
       }
     },
     {
+      "id": "ga-nfhs-2065859",
+      "stream_id": 2065859,
+      "extension": "ts",
+      "original_name": "NFHS Network 4427: Thomas Jefferson Academy vs. Robert Toombs Christian Academy Varsity Boys Basketball @ 8 Dec 08:30 PM ET",
+      "name": "Thomas Jefferson Academy vs. Robert Toombs Christian Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:30:00.000-05:00",
+      "stop": "2026-12-08T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Thomas Jefferson Academy",
+        "Robert Toombs Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Thomas Jefferson Academy",
+          "core": "thomas jefferson academy",
+          "confidence": 2
+        },
+        {
+          "team": "Robert Toombs Christian Academy",
+          "core": "robert toombs christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2065845",
       "stream_id": 2065845,
       "extension": "ts",
@@ -9696,6 +10422,11 @@
           "team": "Salem Christian High School",
           "core": "salem christian",
           "confidence": 2
+        },
+        {
+          "team": "Bethlehem Christian School",
+          "core": "bethlehem christian",
+          "confidence": 1
         }
       ],
       "playback_verification": {
@@ -9899,6 +10630,35 @@
         {
           "team": "Dooly County High School",
           "core": "dooly county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2065697",
+      "stream_id": 2065697,
+      "extension": "ts",
+      "original_name": "NFHS Network 4589: Westfield Academy vs. First Presbyterian Day School Varsity Boys Basketball @ 8 Dec 08:30 PM ET",
+      "name": "Westfield Academy vs. First Presbyterian Day School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:30:00.000-05:00",
+      "stop": "2026-12-08T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Westfield Academy",
+        "First Presbyterian Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "First Presbyterian Day School",
+          "core": "first presbyterian day",
           "confidence": 2
         }
       ],
@@ -10367,6 +11127,40 @@
       }
     },
     {
+      "id": "ga-nfhs-2065542",
+      "stream_id": 2065542,
+      "extension": "ts",
+      "original_name": "NFHS Network 4744: John Milledge Academy vs. Trinity Christian School Varsity Boys Basketball @ 8 Dec 08:30 PM ET",
+      "name": "John Milledge Academy vs. Trinity Christian School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:30:00.000-05:00",
+      "stop": "2026-12-08T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "John Milledge Academy",
+        "Trinity Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "John Milledge Academy",
+          "core": "john milledge academy",
+          "confidence": 2
+        },
+        {
+          "team": "Trinity Christian School",
+          "core": "trinity christian",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
       "id": "ga-nfhs-2065540",
       "stream_id": 2065540,
       "extension": "ts",
@@ -10482,6 +11276,40 @@
           "team": "Lassiter High School",
           "core": "lassiter",
           "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2065521",
+      "stream_id": 2065521,
+      "extension": "ts",
+      "original_name": "NFHS Network 4765: Furtah Preparatory School vs. St Mary's Academy Varsity Boys Basketball @ 8 Dec 08:30 PM ET",
+      "name": "Furtah Preparatory School vs. St Mary's Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-08T20:30:00.000-05:00",
+      "stop": "2026-12-08T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Furtah Preparatory School",
+        "St Mary's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Furtah Preparatory School",
+          "core": "furtah preparatory",
+          "confidence": 2
+        },
+        {
+          "team": "St Mary's Academy",
+          "core": "st mary s academy",
+          "confidence": 2
         }
       ],
       "playback_verification": {
@@ -10754,6 +11582,11 @@
         "Sherwood Christian Academy"
       ],
       "matched_schools": [
+        {
+          "team": "Terrell Academy",
+          "core": "terrell academy",
+          "confidence": 2
+        },
         {
           "team": "Sherwood Christian Academy",
           "core": "sherwood christian academy",
