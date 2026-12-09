@@ -1,20 +1,6 @@
 {
   "version": 1,
   "streams": {
-    "2067048": {
-      "original_name": "NFHS Network 3264: LaFayette High School vs. Gordon Lee High School Varsity Boys Wrestling @ 8 Dec 05:30 AM ET",
-      "last_checked_at": "2026-12-08T10:50:39.170Z",
-      "last_result": "network_error",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2067050": {
-      "original_name": "NFHS Network 3262: Westwood Schools vs. Byne Christian School Middle School Boys Basketball @ 8 Dec 05:00 AM ET",
-      "last_checked_at": "2026-12-08T10:50:39.048Z",
-      "last_result": "network_error",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
     "2070032": {
       "original_name": "NFHS Network 331: Thomas County Central High School vs. Colquitt County High School Junior Varsity Boys Basketball @ 8 Dec 05:15 PM ET",
       "last_checked_at": "2026-12-08T22:09:31.707Z",
@@ -57,6 +43,13 @@
       "last_video_at": null,
       "consecutive_failures": 1
     },
+    "2070208": {
+      "original_name": "NFHS Network 155: Centennial High School vs. Howard High School Junior Varsity Boys Basketball @ 9 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-09T21:55:49.201Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
     "2070218": {
       "original_name": "NFHS Network 145: Jeff Davis High School vs. Irwin County High School Junior Varsity Girls Basketball @ 8 Dec 05:00 PM ET",
       "last_checked_at": "2026-12-08T22:09:50.739Z",
@@ -71,6 +64,13 @@
       "last_video_at": null,
       "consecutive_failures": 1,
       "http_status": 502
+    },
+    "2070230": {
+      "original_name": "NFHS Network 133: Howard High School vs. Centennial High School Junior Varsity Girls Basketball @ 9 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-09T21:55:48.784Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
     },
     "2070243": {
       "original_name": "NFHS Network 120: Caledonia High School vs. Unity Christian High School Freshman Girls Basketball @ 8 Dec 05:00 PM ET",
@@ -87,6 +87,20 @@
       "consecutive_failures": 1,
       "http_status": 502
     },
+    "2070252": {
+      "original_name": "NFHS Network 111: Sumter County High School vs. Deerfield-Windsor School Middle School Girls Basketball @ 9 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-09T21:55:47.928Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2070269": {
+      "original_name": "NFHS Network 94: Away vs. Jones County High School Varsity Boys Wrestling @ 9 Dec 05:00 PM ET",
+      "last_checked_at": "2026-12-09T21:55:46.910Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
     "2070273": {
       "original_name": "NFHS Network 90: Temple High School vs. Wesleyan School Junior Varsity Boys Basketball @ 8 Dec 04:45 PM ET",
       "last_checked_at": "2026-12-08T22:09:41.758Z",
@@ -102,6 +116,13 @@
       "last_video_at": null,
       "consecutive_failures": 1,
       "http_status": 502
+    },
+    "2070322": {
+      "original_name": "NFHS Network 43: Cornerstone Charter Academy vs. The First Academy Middle School Boys Soccer @ 9 Dec 04:30 PM ET",
+      "last_checked_at": "2026-12-09T21:55:46.824Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
     },
     "2070332": {
       "original_name": "NFHS Network 33: Meadowcreek High School vs. Archer High School Freshman Boys Basketball @ 8 Dec 04:00 PM ET",
@@ -134,11 +155,9 @@
       "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-12-08T22:09:50.739Z",
-  "last_run_checks": 16,
+  "last_run_at": "2026-12-09T21:55:49.202Z",
+  "last_run_checks": 5,
   "last_run_outcomes": {
-    "video_not_decodable": 7,
-    "network_error": 3,
-    "http_error": 6
+    "video_not_decodable": 5
   }
 }
