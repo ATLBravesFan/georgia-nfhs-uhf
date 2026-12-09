@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T08:53:36.794-05:00",
+  "generated_at": "2026-12-09T17:17:00.786-05:00",
   "eastern_date": "2026-12-09",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
   "total_georgia_matches_found": 72,
   "georgia_channel_count": 72,
-  "currently_live_estimate": 0,
-  "upcoming_next_7_days": 72,
+  "currently_live_estimate": 5,
+  "upcoming_next_7_days": 67,
   "completed_today_but_still_visible": 0,
   "placeholder_active": false,
   "directory_sources": {
@@ -2274,7 +2274,5 @@
         "matchup_confirmed": false
       }
     }
-  ],
-  "playback_checked_at": "2026-12-09T21:55:49.202Z",
-  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
+  ]
 }
