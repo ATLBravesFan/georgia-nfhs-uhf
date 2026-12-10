@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T23:47:20.069-05:00",
-  "eastern_date": "2026-12-09",
+  "generated_at": "2026-12-10T16:34:55.418-05:00",
+  "eastern_date": "2026-12-10",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
-  "total_georgia_matches_found": 72,
-  "georgia_channel_count": 10,
-  "currently_live_estimate": 6,
-  "upcoming_next_7_days": 3,
-  "completed_today_but_still_visible": 62,
+  "total_georgia_matches_found": 171,
+  "georgia_channel_count": 171,
+  "currently_live_estimate": 2,
+  "upcoming_next_7_days": 169,
+  "completed_today_but_still_visible": 0,
   "placeholder_active": false,
   "directory_sources": {
     "GHSA": {
@@ -27,23 +27,23 @@
   "school_name_count": 662,
   "channels": [
     {
-      "id": "ga-nfhs-2067953",
-      "stream_id": 2067953,
+      "id": "ga-nfhs-2070205",
+      "stream_id": 2070205,
       "extension": "ts",
-      "original_name": "NFHS Network 2373: Away vs. Walnut Grove High School Varsity Girls Wrestling @ 9 Dec 09:00 PM ET",
-      "name": "Away vs. Walnut Grove High School Varsity Girls Wrestling",
+      "original_name": "NFHS Network 158: Woodland Baptist Christian School vs. Calvary Christian Middle School Girls Basketball @ 10 Dec 04:30 PM ET",
+      "name": "Woodland Baptist Christian School vs. Calvary Christian Middle School Girls Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T21:00:00.000-05:00",
-      "stop": "2026-12-10T00:00:00.000-05:00",
-      "sport": "Wrestling",
+      "start": "2026-12-10T16:30:00.000-05:00",
+      "stop": "2026-12-10T19:00:00.000-05:00",
+      "sport": "Basketball",
       "teams": [
-        "Away",
-        "Walnut Grove High School"
+        "Woodland Baptist Christian School",
+        "Calvary Christian"
       ],
       "matched_schools": [
         {
-          "team": "Walnut Grove High School",
-          "core": "walnut grove",
+          "team": "Calvary Christian",
+          "core": "calvary christian",
           "confidence": 2
         }
       ],
@@ -56,17 +56,1922 @@
       }
     },
     {
-      "id": "ga-nfhs-2067945",
-      "stream_id": 2067945,
+      "id": "ga-nfhs-2070185",
+      "stream_id": 2070185,
       "extension": "ts",
-      "original_name": "NFHS Network 2381: Boise High School vs. Mountain View High School Varsity Boys Wrestling @ 9 Dec 09:00 PM ET",
-      "name": "Boise High School vs. Mountain View High School Varsity Boys Wrestling",
+      "original_name": "NFHS Network 178: Crossroads Christian School Middle School Girls Basketball @ 10 Dec 04:30 PM ET",
+      "name": "Crossroads Christian School Middle School Girls Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T21:00:00.000-05:00",
-      "stop": "2026-12-10T00:00:00.000-05:00",
+      "start": "2026-12-10T16:30:00.000-05:00",
+      "stop": "2026-12-10T19:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Crossroads Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Crossroads Christian School",
+          "core": "crossroads christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070177",
+      "stream_id": 2070177,
+      "extension": "ts",
+      "original_name": "NFHS Network 186: Frederica Academy vs. Pinewood Christian Academy Middle School Girls Basketball @ 10 Dec 04:45 PM ET",
+      "name": "Frederica Academy vs. Pinewood Christian Academy Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T16:45:00.000-05:00",
+      "stop": "2026-12-10T19:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Frederica Academy",
+        "Pinewood Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Frederica Academy",
+          "core": "frederica academy",
+          "confidence": 2
+        },
+        {
+          "team": "Pinewood Christian Academy",
+          "core": "pinewood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070163",
+      "stream_id": 2070163,
+      "extension": "ts",
+      "original_name": "NFHS Network 200: North Cobb Christian School vs. Fellowship Christian School Middle School Boys And Girls Basketball @ 10 Dec 04:55 PM ET",
+      "name": "North Cobb Christian School vs. Fellowship Christian School Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T16:55:00.000-05:00",
+      "stop": "2026-12-10T19:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "North Cobb Christian School",
+        "Fellowship Christian School Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Cobb Christian School",
+          "core": "north cobb christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070157",
+      "stream_id": 2070157,
+      "extension": "ts",
+      "original_name": "NFHS Network 206: Glascock County High School vs. David Emanuel Academy Middle School Boys And Girls Basketball @ 10 Dec 04:55 PM ET",
+      "name": "Glascock County High School vs. David Emanuel Academy Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T16:55:00.000-05:00",
+      "stop": "2026-12-10T19:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Glascock County High School",
+        "David Emanuel Academy Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Glascock County High School",
+          "core": "glascock county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070149",
+      "stream_id": 2070149,
+      "extension": "ts",
+      "original_name": "NFHS Network 214: Terrell Academy vs. Southwest Georgia Academy Junior Varsity Boys And Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Terrell Academy vs. Southwest Georgia Academy Junior Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Terrell Academy",
+        "Southwest Georgia Academy Junior Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Terrell Academy",
+          "core": "terrell academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070125",
+      "stream_id": 2070125,
+      "extension": "ts",
+      "original_name": "NFHS Network 238: Weber School vs. The Walker School Junior Varsity Boys Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Weber School vs. The Walker School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Weber School",
+        "The Walker School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Weber School",
+          "core": "weber",
+          "confidence": 1
+        },
+        {
+          "team": "The Walker School",
+          "core": "walker",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070100",
+      "stream_id": 2070100,
+      "extension": "ts",
+      "original_name": "NFHS Network 263: Unity Christian School vs. Dominion Christian School Middle School Boys And Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Unity Christian School vs. Dominion Christian School Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Unity Christian School",
+        "Dominion Christian School Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Unity Christian School",
+          "core": "unity christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070094",
+      "stream_id": 2070094,
+      "extension": "ts",
+      "original_name": "NFHS Network 269: Edmund Burke Academy vs. John Hancock Academy Middle School Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Edmund Burke Academy vs. John Hancock Academy Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Edmund Burke Academy",
+        "John Hancock Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Edmund Burke Academy",
+          "core": "edmund burke academy",
+          "confidence": 2
+        },
+        {
+          "team": "John Hancock Academy",
+          "core": "john hancock academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070093",
+      "stream_id": 2070093,
+      "extension": "ts",
+      "original_name": "NFHS Network 270: Unity Christian High School vs. South Christian High School Freshman Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Unity Christian High School vs. South Christian High School Freshman Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Unity Christian High School",
+        "South Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Unity Christian High School",
+          "core": "unity christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070085",
+      "stream_id": 2070085,
+      "extension": "ts",
+      "original_name": "NFHS Network 278: Mount Vernon School vs. Mount Pisgah Christian School Middle School Boys And Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Mount Vernon School vs. Mount Pisgah Christian School Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mount Vernon School",
+        "Mount Pisgah Christian School Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mount Vernon School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070058",
+      "stream_id": 2070058,
+      "extension": "ts",
+      "original_name": "NFHS Network 305: Arendell Parrott Academy vs. Wayne Christian School Junior Varsity Boys Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Arendell Parrott Academy vs. Wayne Christian School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Arendell Parrott Academy",
+        "Wayne Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Wayne Christian School",
+          "core": "wayne christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070054",
+      "stream_id": 2070054,
+      "extension": "ts",
+      "original_name": "NFHS Network 309: Covenant Academy vs. Fullington Academy Middle School Boys And Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Covenant Academy vs. Fullington Academy Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Covenant Academy",
+        "Fullington Academy Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Covenant Academy",
+          "core": "covenant academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070051",
+      "stream_id": 2070051,
+      "extension": "ts",
+      "original_name": "NFHS Network 312: Away vs. Friendship Christian School Junior Varsity Boys Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Away vs. Friendship Christian School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Away",
+        "Friendship Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Friendship Christian School",
+          "core": "friendship christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070045",
+      "stream_id": 2070045,
+      "extension": "ts",
+      "original_name": "NFHS Network 318: Bethlehem Christian Academy vs. Athens Christian School Middle School Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Bethlehem Christian Academy vs. Athens Christian School Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Bethlehem Christian Academy",
+        "Athens Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Bethlehem Christian Academy",
+          "core": "bethlehem christian academy",
+          "confidence": 1
+        },
+        {
+          "team": "Athens Christian School",
+          "core": "athens christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070038",
+      "stream_id": 2070038,
+      "extension": "ts",
+      "original_name": "NFHS Network 325: Johnson County High School vs. Unaka High School Junior Varsity Boys And Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Johnson County High School vs. Unaka High School Junior Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Johnson County High School",
+        "Unaka High School Junior Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Johnson County High School",
+          "core": "johnson county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070024",
+      "stream_id": 2070024,
+      "extension": "ts",
+      "original_name": "NFHS Network 339: Augusta Preparatory Day School vs. Westminster Schools of Augusta Middle School Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Augusta Preparatory Day School vs. Westminster Schools of Augusta Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Augusta Preparatory Day School",
+        "Westminster Schools of Augusta"
+      ],
+      "matched_schools": [
+        {
+          "team": "Augusta Preparatory Day School",
+          "core": "augusta preparatory day",
+          "confidence": 2
+        },
+        {
+          "team": "Westminster Schools of Augusta",
+          "core": "westminster schools of augusta",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070021",
+      "stream_id": 2070021,
+      "extension": "ts",
+      "original_name": "NFHS Network 342: Westminster Schools vs. Pace Academy Middle School Girls Basketball @ 10 Dec 05:00 PM ET",
+      "name": "Westminster Schools vs. Pace Academy Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:00:00.000-05:00",
+      "stop": "2026-12-10T19:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Westminster Schools",
+        "Pace Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Pace Academy",
+          "core": "pace academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2070006",
+      "stream_id": 2070006,
+      "extension": "ts",
+      "original_name": "NFHS Network 357: Dawson County High School vs. Fannin County High School Middle School Boys Basketball @ 10 Dec 05:15 PM ET",
+      "name": "Dawson County High School vs. Fannin County High School Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:15:00.000-05:00",
+      "stop": "2026-12-10T19:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Dawson County High School",
+        "Fannin County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Dawson County High School",
+          "core": "dawson county",
+          "confidence": 2
+        },
+        {
+          "team": "Fannin County High School",
+          "core": "fannin county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069995",
+      "stream_id": 2069995,
+      "extension": "ts",
+      "original_name": "NFHS Network 368: Victory Baptist School vs. Westminster Christian Academy Junior Varsity Boys Basketball @ 10 Dec 05:15 PM ET",
+      "name": "Victory Baptist School vs. Westminster Christian Academy Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:15:00.000-05:00",
+      "stop": "2026-12-10T19:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Victory Baptist School",
+        "Westminster Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Victory Baptist School",
+          "core": "victory baptist",
+          "confidence": 2
+        },
+        {
+          "team": "Westminster Christian Academy",
+          "core": "westminster christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069988",
+      "stream_id": 2069988,
+      "extension": "ts",
+      "original_name": "NFHS Network 375: Anchor Christian Academy vs. Veritas Academy Junior Varsity Boys Basketball @ 10 Dec 05:25 PM ET",
+      "name": "Anchor Christian Academy vs. Veritas Academy Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:25:00.000-05:00",
+      "stop": "2026-12-10T19:55:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Anchor Christian Academy",
+        "Veritas Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Veritas Academy",
+          "core": "veritas academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069984",
+      "stream_id": 2069984,
+      "extension": "ts",
+      "original_name": "NFHS Network 379: Horizon Christian Academy vs. Cherokee Christian Schools Middle School Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Horizon Christian Academy vs. Cherokee Christian Schools Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Horizon Christian Academy",
+        "Cherokee Christian Schools"
+      ],
+      "matched_schools": [
+        {
+          "team": "Horizon Christian Academy",
+          "core": "horizon christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069955",
+      "stream_id": 2069955,
+      "extension": "ts",
+      "original_name": "NFHS Network 408: Oakwood Christian Academy vs. St Jude School Middle School Boys And Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Oakwood Christian Academy vs. St Jude School Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Oakwood Christian Academy",
+        "St Jude School Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Oakwood Christian Academy",
+          "core": "oakwood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069947",
+      "stream_id": 2069947,
+      "extension": "ts",
+      "original_name": "NFHS Network 416: Loganville Christian Academy vs. Lakeview Academy Junior Varsity Boys Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Loganville Christian Academy vs. Lakeview Academy Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Loganville Christian Academy",
+        "Lakeview Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Loganville Christian Academy",
+          "core": "loganville christian academy",
+          "confidence": 2
+        },
+        {
+          "team": "Lakeview Academy",
+          "core": "lakeview academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069945",
+      "stream_id": 2069945,
+      "extension": "ts",
+      "original_name": "NFHS Network 418: Away vs. Chapel Hill High School Junior Varsity Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Away vs. Chapel Hill High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Away",
+        "Chapel Hill High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Chapel Hill High School",
+          "core": "chapel hill",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069937",
+      "stream_id": 2069937,
+      "extension": "ts",
+      "original_name": "NFHS Network 426: Geneva High School vs. Providence Christian School Junior Varsity Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Geneva High School vs. Providence Christian School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Geneva High School",
+        "Providence Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Providence Christian School",
+          "core": "providence christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069924",
+      "stream_id": 2069924,
+      "extension": "ts",
+      "original_name": "NFHS Network 439: New Hampstead High School vs. Islands High School Junior Varsity Boys Basketball @ 10 Dec 05:30 PM ET",
+      "name": "New Hampstead High School vs. Islands High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "New Hampstead High School",
+        "Islands High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "New Hampstead High School",
+          "core": "new hampstead",
+          "confidence": 2
+        },
+        {
+          "team": "Islands High School",
+          "core": "islands",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069914",
+      "stream_id": 2069914,
+      "extension": "ts",
+      "original_name": "NFHS Network 449: Forbush High School vs. North Forsyth High School Junior Varsity Boys Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Forbush High School vs. North Forsyth High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Forbush High School",
+        "North Forsyth High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Forsyth High School",
+          "core": "north forsyth",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069893",
+      "stream_id": 2069893,
+      "extension": "ts",
+      "original_name": "NFHS Network 470: Prince Avenue Christian School vs. Athens Academy Middle School Boys And Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Prince Avenue Christian School vs. Athens Academy Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Prince Avenue Christian School",
+        "Athens Academy Middle School Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Prince Avenue Christian School",
+          "core": "prince avenue christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069887",
+      "stream_id": 2069887,
+      "extension": "ts",
+      "original_name": "NFHS Network 476: Friendship Christian School vs. Davidson Academy Freshman Boys Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Friendship Christian School vs. Davidson Academy Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Friendship Christian School",
+        "Davidson Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Friendship Christian School",
+          "core": "friendship christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069884",
+      "stream_id": 2069884,
+      "extension": "ts",
+      "original_name": "NFHS Network 479: South Gwinnett High School vs. Rockdale County High School Junior Varsity Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "South Gwinnett High School vs. Rockdale County High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "South Gwinnett High School",
+        "Rockdale County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "South Gwinnett High School",
+          "core": "south gwinnett",
+          "confidence": 2
+        },
+        {
+          "team": "Rockdale County High School",
+          "core": "rockdale county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069861",
+      "stream_id": 2069861,
+      "extension": "ts",
+      "original_name": "NFHS Network 501: Away vs. Southeast Whitfield High School Varsity Boys Wrestling @ 10 Dec 05:30 PM ET",
+      "name": "Away vs. Southeast Whitfield High School Varsity Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
       "sport": "Wrestling",
       "teams": [
-        "Boise High School",
+        "Away",
+        "Southeast Whitfield High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Southeast Whitfield High School",
+          "core": "southeast whitfield",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069848",
+      "stream_id": 2069848,
+      "extension": "ts",
+      "original_name": "NFHS Network 513: George Walton Academy vs. Providence Christian Academy Middle School Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "George Walton Academy vs. Providence Christian Academy Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "George Walton Academy",
+        "Providence Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "George Walton Academy",
+          "core": "george walton academy",
+          "confidence": 2
+        },
+        {
+          "team": "Providence Christian Academy",
+          "core": "providence christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069843",
+      "stream_id": 2069843,
+      "extension": "ts",
+      "original_name": "NFHS Network 518: Away vs. Central Christian High School Middle School Girls Basketball @ 10 Dec 05:30 PM ET",
+      "name": "Away vs. Central Christian High School Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:30:00.000-05:00",
+      "stop": "2026-12-10T20:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Away",
+        "Central Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Central Christian High School",
+          "core": "central christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069822",
+      "stream_id": 2069822,
+      "extension": "ts",
+      "original_name": "NFHS Network 538: Calvary Day School vs. The North Carolina Leadership Academy Middle School Boys Wrestling @ 10 Dec 05:45 PM ET",
+      "name": "Calvary Day School vs. The North Carolina Leadership Academy Middle School Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:45:00.000-05:00",
+      "stop": "2026-12-10T20:45:00.000-05:00",
+      "sport": "Wrestling",
+      "teams": [
+        "Calvary Day School",
+        "The North Carolina Leadership Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Calvary Day School",
+          "core": "calvary day",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069821",
+      "stream_id": 2069821,
+      "extension": "ts",
+      "original_name": "NFHS Network 539: Frederica Academy vs. Pinewood Christian Academy Middle School Boys Basketball @ 10 Dec 05:45 PM ET",
+      "name": "Frederica Academy vs. Pinewood Christian Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:45:00.000-05:00",
+      "stop": "2026-12-10T20:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Frederica Academy",
+        "Pinewood Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Frederica Academy",
+          "core": "frederica academy",
+          "confidence": 2
+        },
+        {
+          "team": "Pinewood Christian Academy",
+          "core": "pinewood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069816",
+      "stream_id": 2069816,
+      "extension": "ts",
+      "original_name": "NFHS Network 543: Greater Atlanta Christian School vs. Wesleyan School Middle School Girls Basketball @ 10 Dec 05:45 PM ET",
+      "name": "Greater Atlanta Christian School vs. Wesleyan School Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:45:00.000-05:00",
+      "stop": "2026-12-10T20:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Greater Atlanta Christian School",
+        "Wesleyan School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Greater Atlanta Christian School",
+          "core": "greater atlanta christian",
+          "confidence": 2
+        },
+        {
+          "team": "Wesleyan School",
+          "core": "wesleyan",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069807",
+      "stream_id": 2069807,
+      "extension": "ts",
+      "original_name": "NFHS Network 552: Woodland Baptist Christian School vs. Calvary Christian Middle School Boys Basketball @ 10 Dec 05:45 PM ET",
+      "name": "Woodland Baptist Christian School vs. Calvary Christian Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:45:00.000-05:00",
+      "stop": "2026-12-10T20:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Woodland Baptist Christian School",
+        "Calvary Christian"
+      ],
+      "matched_schools": [
+        {
+          "team": "Calvary Christian",
+          "core": "calvary christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069804",
+      "stream_id": 2069804,
+      "extension": "ts",
+      "original_name": "NFHS Network 554: Away vs. Mary Persons High School Varsity Boys Wrestling @ 10 Dec 05:45 PM ET",
+      "name": "Away vs. Mary Persons High School Varsity Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:45:00.000-05:00",
+      "stop": "2026-12-10T20:45:00.000-05:00",
+      "sport": "Wrestling",
+      "teams": [
+        "Away",
+        "Mary Persons High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mary Persons High School",
+          "core": "mary persons",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069803",
+      "stream_id": 2069803,
+      "extension": "ts",
+      "original_name": "NFHS Network 555: Cherokee Classical Academy vs. The King's Academy Middle School Girls Basketball @ 10 Dec 05:45 PM ET",
+      "name": "Cherokee Classical Academy vs. The King's Academy Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T17:45:00.000-05:00",
+      "stop": "2026-12-10T20:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Cherokee Classical Academy",
+        "The King's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "The King's Academy",
+          "core": "king s academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069793",
+      "stream_id": 2069793,
+      "extension": "ts",
+      "original_name": "NFHS Network 565: Forest Park High School vs. Gainesville High School Varsity Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Forest Park High School vs. Gainesville High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Forest Park High School",
+        "Gainesville High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Forest Park High School",
+          "core": "forest park",
+          "confidence": 1
+        },
+        {
+          "team": "Gainesville High School",
+          "core": "gainesville",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069782",
+      "stream_id": 2069782,
+      "extension": "ts",
+      "original_name": "NFHS Network 575: Arendell Parrott Academy vs. Wayne Christian School Varsity Girls Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Arendell Parrott Academy vs. Wayne Christian School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Arendell Parrott Academy",
+        "Wayne Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Wayne Christian School",
+          "core": "wayne christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069776",
+      "stream_id": 2069776,
+      "extension": "ts",
+      "original_name": "NFHS Network 581: Westminster Schools vs. Pace Academy Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Westminster Schools vs. Pace Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Westminster Schools",
+        "Pace Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Pace Academy",
+          "core": "pace academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069770",
+      "stream_id": 2069770,
+      "extension": "ts",
+      "original_name": "NFHS Network 586: South Christian High School vs. Unity Christian High School Freshman Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "South Christian High School vs. Unity Christian High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "South Christian High School",
+        "Unity Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Unity Christian High School",
+          "core": "unity christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069755",
+      "stream_id": 2069755,
+      "extension": "ts",
+      "original_name": "NFHS Network 600: Altha Public School vs. Liberty County High School Junior Varsity Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Altha Public School vs. Liberty County High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Altha Public School",
+        "Liberty County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Liberty County High School",
+          "core": "liberty county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069735",
+      "stream_id": 2069735,
+      "extension": "ts",
+      "original_name": "NFHS Network 619: Bethlehem Christian Academy vs. Athens Christian School Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Bethlehem Christian Academy vs. Athens Christian School Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Bethlehem Christian Academy",
+        "Athens Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Bethlehem Christian Academy",
+          "core": "bethlehem christian academy",
+          "confidence": 1
+        },
+        {
+          "team": "Athens Christian School",
+          "core": "athens christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069721",
+      "stream_id": 2069721,
+      "extension": "ts",
+      "original_name": "NFHS Network 632: Veritas Academy vs. Memorial Day School Middle School Girls Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Veritas Academy vs. Memorial Day School Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Veritas Academy",
+        "Memorial Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Veritas Academy",
+          "core": "veritas academy",
+          "confidence": 2
+        },
+        {
+          "team": "Memorial Day School",
+          "core": "memorial day",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069701",
+      "stream_id": 2069701,
+      "extension": "ts",
+      "original_name": "NFHS Network 651: Buford High School vs. Gainesville High School Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Buford High School vs. Gainesville High School Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Buford High School",
+        "Gainesville High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Buford High School",
+          "core": "buford",
+          "confidence": 1
+        },
+        {
+          "team": "Gainesville High School",
+          "core": "gainesville",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069686",
+      "stream_id": 2069686,
+      "extension": "ts",
+      "original_name": "NFHS Network 665: Augusta Preparatory Day School vs. Westminster Schools of Augusta Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Augusta Preparatory Day School vs. Westminster Schools of Augusta Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Augusta Preparatory Day School",
+        "Westminster Schools of Augusta"
+      ],
+      "matched_schools": [
+        {
+          "team": "Augusta Preparatory Day School",
+          "core": "augusta preparatory day",
+          "confidence": 2
+        },
+        {
+          "team": "Westminster Schools of Augusta",
+          "core": "westminster schools of augusta",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069681",
+      "stream_id": 2069681,
+      "extension": "ts",
+      "original_name": "NFHS Network 668: Lakeview-Fort Ogleth. High School vs. The Dalton Academy Junior Varsity Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Lakeview-Fort Ogleth. High School vs. The Dalton Academy Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Lakeview-Fort Ogleth. High School",
+        "The Dalton Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "The Dalton Academy",
+          "core": "dalton academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069677",
+      "stream_id": 2069677,
+      "extension": "ts",
+      "original_name": "NFHS Network 671: Sulligent High School vs. Marion County High School Junior Varsity Girls Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Sulligent High School vs. Marion County High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Sulligent High School",
+        "Marion County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Marion County High School",
+          "core": "marion county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069665",
+      "stream_id": 2069665,
+      "extension": "ts",
+      "original_name": "NFHS Network 682: Creekside Christian Academy Varsity Girls Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Creekside Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Creekside Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Creekside Christian Academy",
+          "core": "creekside christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069658",
+      "stream_id": 2069658,
+      "extension": "ts",
+      "original_name": "NFHS Network 689: Mt. Bethel Christian Academy vs. Galloway School Junior Varsity Girls Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Mt. Bethel Christian Academy vs. Galloway School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mt. Bethel Christian Academy",
+        "Galloway School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mt. Bethel Christian Academy",
+          "core": "mt bethel christian academy",
+          "confidence": 2
+        },
+        {
+          "team": "Galloway School",
+          "core": "galloway",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069622",
+      "stream_id": 2069622,
+      "extension": "ts",
+      "original_name": "NFHS Network 725: Edmund Burke Academy vs. John Hancock Academy Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Edmund Burke Academy vs. John Hancock Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Edmund Burke Academy",
+        "John Hancock Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Edmund Burke Academy",
+          "core": "edmund burke academy",
+          "confidence": 2
+        },
+        {
+          "team": "John Hancock Academy",
+          "core": "john hancock academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069597",
+      "stream_id": 2069597,
+      "extension": "ts",
+      "original_name": "NFHS Network 750: Fulton Science Academy vs. Fideles Christian School Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Fulton Science Academy vs. Fideles Christian School Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Fulton Science Academy",
+        "Fideles Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Fulton Science Academy",
+          "core": "fulton science academy",
+          "confidence": 2
+        },
+        {
+          "team": "Fideles Christian School",
+          "core": "fideles christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069589",
+      "stream_id": 2069589,
+      "extension": "ts",
+      "original_name": "NFHS Network 758: Crossroads Christian School Middle School Boys Basketball @ 10 Dec 06:00 PM ET",
+      "name": "Crossroads Christian School Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:00:00.000-05:00",
+      "stop": "2026-12-10T20:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Crossroads Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Crossroads Christian School",
+          "core": "crossroads christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069554",
+      "stream_id": 2069554,
+      "extension": "ts",
+      "original_name": "NFHS Network 793: Thales Academy - Cary vs. Friendship Christian School Varsity Boys Basketball @ 10 Dec 06:15 PM ET",
+      "name": "Thales Academy - Cary vs. Friendship Christian School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:15:00.000-05:00",
+      "stop": "2026-12-10T20:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Thales Academy - Cary",
+        "Friendship Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Friendship Christian School",
+          "core": "friendship christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069507",
+      "stream_id": 2069507,
+      "extension": "ts",
+      "original_name": "NFHS Network 840: Weber School vs. The Walker School Junior Varsity Girls Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Weber School vs. The Walker School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Weber School",
+        "The Walker School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Weber School",
+          "core": "weber",
+          "confidence": 1
+        },
+        {
+          "team": "The Walker School",
+          "core": "walker",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069397",
+      "stream_id": 2069397,
+      "extension": "ts",
+      "original_name": "NFHS Network 950: Horizon Christian Academy vs. Cherokee Christian Schools Middle School Boys Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Horizon Christian Academy vs. Cherokee Christian Schools Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Horizon Christian Academy",
+        "Cherokee Christian Schools"
+      ],
+      "matched_schools": [
+        {
+          "team": "Horizon Christian Academy",
+          "core": "horizon christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069348",
+      "stream_id": 2069348,
+      "extension": "ts",
+      "original_name": "NFHS Network 999: Stewart County High School vs. Waverly Central High School Junior Varsity Boys Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Stewart County High School vs. Waverly Central High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Stewart County High School",
+        "Waverly Central High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Stewart County High School",
+          "core": "stewart county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069310",
+      "stream_id": 2069310,
+      "extension": "ts",
+      "original_name": "NFHS Network 1037: Fayette County High School vs. South Lamar High School Junior Varsity Boys Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Fayette County High School vs. South Lamar High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Fayette County High School",
+        "South Lamar High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Fayette County High School",
+          "core": "fayette county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069307",
+      "stream_id": 2069307,
+      "extension": "ts",
+      "original_name": "NFHS Network 1040: Unity Christian High School vs. South Christian High School Junior Varsity Girls Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Unity Christian High School vs. South Christian High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Unity Christian High School",
+        "South Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Unity Christian High School",
+          "core": "unity christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069266",
+      "stream_id": 2069266,
+      "extension": "ts",
+      "original_name": "NFHS Network 1081: Geneva High School vs. Providence Christian School Junior Varsity Boys Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Geneva High School vs. Providence Christian School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Geneva High School",
+        "Providence Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Providence Christian School",
+          "core": "providence christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069264",
+      "stream_id": 2069264,
+      "extension": "ts",
+      "original_name": "NFHS Network 1083: Jerome High School vs. Mountain View High School Varsity Girls Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Jerome High School vs. Mountain View High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Jerome High School",
         "Mountain View High School"
       ],
       "matched_schools": [
@@ -85,18 +1990,1412 @@
       }
     },
     {
-      "id": "ga-nfhs-2067938",
-      "stream_id": 2067938,
+      "id": "ga-nfhs-2069217",
+      "stream_id": 2069217,
       "extension": "ts",
-      "original_name": "NFHS Network 2388: St. John Bosco Academy vs. Salmon River High School Junior Varsity Boys Basketball @ 9 Dec 09:00 PM ET",
-      "name": "St. John Bosco Academy vs. Salmon River High School Junior Varsity Boys Basketball",
+      "original_name": "NFHS Network 1130: Carolina Friends School vs. Crossroads Christian School Varsity Girls Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Carolina Friends School vs. Crossroads Christian School Varsity Girls Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T21:00:00.000-05:00",
-      "stop": "2026-12-09T23:30:00.000-05:00",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
       "sport": "Basketball",
       "teams": [
-        "St. John Bosco Academy",
-        "Salmon River High School"
+        "Carolina Friends School",
+        "Crossroads Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Crossroads Christian School",
+          "core": "crossroads christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069204",
+      "stream_id": 2069204,
+      "extension": "ts",
+      "original_name": "NFHS Network 1143: Friendship Christian School vs. Davidson Academy Junior Varsity Boys Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Friendship Christian School vs. Davidson Academy Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Friendship Christian School",
+        "Davidson Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Friendship Christian School",
+          "core": "friendship christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069151",
+      "stream_id": 2069151,
+      "extension": "ts",
+      "original_name": "NFHS Network 1196: George Walton Academy vs. Providence Christian Academy Middle School Boys Basketball @ 10 Dec 06:30 PM ET",
+      "name": "George Walton Academy vs. Providence Christian Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "George Walton Academy",
+        "Providence Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "George Walton Academy",
+          "core": "george walton academy",
+          "confidence": 2
+        },
+        {
+          "team": "Providence Christian Academy",
+          "core": "providence christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069139",
+      "stream_id": 2069139,
+      "extension": "ts",
+      "original_name": "NFHS Network 1208: Victory Baptist School vs. Westminster Christian Academy Varsity Girls Basketball @ 10 Dec 06:30 PM ET",
+      "name": "Victory Baptist School vs. Westminster Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:30:00.000-05:00",
+      "stop": "2026-12-10T21:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Victory Baptist School",
+        "Westminster Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Victory Baptist School",
+          "core": "victory baptist",
+          "confidence": 2
+        },
+        {
+          "team": "Westminster Christian Academy",
+          "core": "westminster christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069107",
+      "stream_id": 2069107,
+      "extension": "ts",
+      "original_name": "NFHS Network 1240: Frederica Academy vs. Pinewood Christian Academy Varsity Girls Basketball @ 10 Dec 06:45 PM ET",
+      "name": "Frederica Academy vs. Pinewood Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:45:00.000-05:00",
+      "stop": "2026-12-10T21:15:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Frederica Academy",
+        "Pinewood Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Frederica Academy",
+          "core": "frederica academy",
+          "confidence": 2
+        },
+        {
+          "team": "Pinewood Christian Academy",
+          "core": "pinewood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069065",
+      "stream_id": 2069065,
+      "extension": "ts",
+      "original_name": "NFHS Network 1282: Konos Academy vs. Brookstone School Varsity Girls Basketball @ 10 Dec 06:50 PM ET",
+      "name": "Konos Academy vs. Brookstone School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:50:00.000-05:00",
+      "stop": "2026-12-10T21:20:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Konos Academy",
+        "Brookstone School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Konos Academy",
+          "core": "konos academy",
+          "confidence": 2
+        },
+        {
+          "team": "Brookstone School",
+          "core": "brookstone",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069059",
+      "stream_id": 2069059,
+      "extension": "ts",
+      "original_name": "NFHS Network 1287: Cherokee Bluff High School vs. Lambert High School Varsity Boys And Girls Basketball @ 10 Dec 06:55 PM ET",
+      "name": "Cherokee Bluff High School vs. Lambert High School Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:55:00.000-05:00",
+      "stop": "2026-12-10T21:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Cherokee Bluff High School",
+        "Lambert High School Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Cherokee Bluff High School",
+          "core": "cherokee bluff",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069057",
+      "stream_id": 2069057,
+      "extension": "ts",
+      "original_name": "NFHS Network 1289: Glascock County High School vs. David Emanuel Academy Varsity Boys And Girls Basketball @ 10 Dec 06:55 PM ET",
+      "name": "Glascock County High School vs. David Emanuel Academy Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:55:00.000-05:00",
+      "stop": "2026-12-10T21:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Glascock County High School",
+        "David Emanuel Academy Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Glascock County High School",
+          "core": "glascock county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069053",
+      "stream_id": 2069053,
+      "extension": "ts",
+      "original_name": "NFHS Network 1293: Loganville Christian Academy vs. Lakeview Academy Varsity Boys And Girls Basketball @ 10 Dec 06:55 PM ET",
+      "name": "Loganville Christian Academy vs. Lakeview Academy Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:55:00.000-05:00",
+      "stop": "2026-12-10T21:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Loganville Christian Academy",
+        "Lakeview Academy Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Loganville Christian Academy",
+          "core": "loganville christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069044",
+      "stream_id": 2069044,
+      "extension": "ts",
+      "original_name": "NFHS Network 1302: Anchor Christian Academy vs. Veritas Academy Varsity Girls Basketball @ 10 Dec 06:55 PM ET",
+      "name": "Anchor Christian Academy vs. Veritas Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T18:55:00.000-05:00",
+      "stop": "2026-12-10T21:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Anchor Christian Academy",
+        "Veritas Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Veritas Academy",
+          "core": "veritas academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069025",
+      "stream_id": 2069025,
+      "extension": "ts",
+      "original_name": "NFHS Network 1320: Griffin Christian High School vs. Saint George's Episcopal School Varsity Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Griffin Christian High School vs. Saint George's Episcopal School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Griffin Christian High School",
+        "Saint George's Episcopal School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Griffin Christian High School",
+          "core": "griffin christian",
+          "confidence": 2
+        },
+        {
+          "team": "Saint George's Episcopal School",
+          "core": "st george s episcopal",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2069000",
+      "stream_id": 2069000,
+      "extension": "ts",
+      "original_name": "NFHS Network 1344: Rutland High School vs. Howard High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Rutland High School vs. Howard High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Rutland High School",
+        "Howard High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Rutland High School",
+          "core": "rutland",
+          "confidence": 1
+        },
+        {
+          "team": "Howard High School",
+          "core": "howard",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068996",
+      "stream_id": 2068996,
+      "extension": "ts",
+      "original_name": "NFHS Network 1347: Edmund Burke Academy vs. John Hancock Academy Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Edmund Burke Academy vs. John Hancock Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Edmund Burke Academy",
+        "John Hancock Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Edmund Burke Academy",
+          "core": "edmund burke academy",
+          "confidence": 2
+        },
+        {
+          "team": "John Hancock Academy",
+          "core": "john hancock academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068991",
+      "stream_id": 2068991,
+      "extension": "ts",
+      "original_name": "NFHS Network 1352: New Hampstead High School vs. Islands High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "New Hampstead High School vs. Islands High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "New Hampstead High School",
+        "Islands High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "New Hampstead High School",
+          "core": "new hampstead",
+          "confidence": 2
+        },
+        {
+          "team": "Islands High School",
+          "core": "islands",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068969",
+      "stream_id": 2068969,
+      "extension": "ts",
+      "original_name": "NFHS Network 1373: Hapeville Charter Career Academy vs. North Clayton High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Hapeville Charter Career Academy vs. North Clayton High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Hapeville Charter Career Academy",
+        "North Clayton High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Clayton High School",
+          "core": "north clayton",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068933",
+      "stream_id": 2068933,
+      "extension": "ts",
+      "original_name": "NFHS Network 1407: Trinity Christian School vs. Robert Toombs Christian Academy Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Trinity Christian School vs. Robert Toombs Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Trinity Christian School",
+        "Robert Toombs Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Trinity Christian School",
+          "core": "trinity christian",
+          "confidence": 1
+        },
+        {
+          "team": "Robert Toombs Christian Academy",
+          "core": "robert toombs christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068929",
+      "stream_id": 2068929,
+      "extension": "ts",
+      "original_name": "NFHS Network 1410: Ridgeland High School vs. Oakwood Christian Academy Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Ridgeland High School vs. Oakwood Christian Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Ridgeland High School",
+        "Oakwood Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Ridgeland High School",
+          "core": "ridgeland",
+          "confidence": 1
+        },
+        {
+          "team": "Oakwood Christian Academy",
+          "core": "oakwood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068923",
+      "stream_id": 2068923,
+      "extension": "ts",
+      "original_name": "NFHS Network 1416: Westover Comprehensive High School vs. Randolph Clay High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Westover Comprehensive High School vs. Randolph Clay High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Westover Comprehensive High School",
+        "Randolph Clay High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Randolph Clay High School",
+          "core": "randolph clay",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068915",
+      "stream_id": 2068915,
+      "extension": "ts",
+      "original_name": "NFHS Network 1423: Miller Grove High School vs. Whitewright High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Miller Grove High School vs. Whitewright High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Miller Grove High School",
+        "Whitewright High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Miller Grove High School",
+          "core": "miller grove",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068870",
+      "stream_id": 2068870,
+      "extension": "ts",
+      "original_name": "NFHS Network 1466: Tri-Cities High School vs. Rockdale County High School Freshman Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Tri-Cities High School vs. Rockdale County High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Tri-Cities High School",
+        "Rockdale County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Tri-Cities High School",
+          "core": "tri cities",
+          "confidence": 2
+        },
+        {
+          "team": "Rockdale County High School",
+          "core": "rockdale county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068829",
+      "stream_id": 2068829,
+      "extension": "ts",
+      "original_name": "NFHS Network 1506: North Forsyth High School vs. Oak Grove High School Varsity Boys Wrestling @ 10 Dec 07:00 PM ET",
+      "name": "North Forsyth High School vs. Oak Grove High School Varsity Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Wrestling",
+      "teams": [
+        "North Forsyth High School",
+        "Oak Grove High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Forsyth High School",
+          "core": "north forsyth",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068828",
+      "stream_id": 2068828,
+      "extension": "ts",
+      "original_name": "NFHS Network 1507: Warren County High School vs. Skyline High School Junior Varsity Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Warren County High School vs. Skyline High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Warren County High School",
+        "Skyline High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Warren County High School",
+          "core": "warren county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068806",
+      "stream_id": 2068806,
+      "extension": "ts",
+      "original_name": "NFHS Network 1529: Altha Public School vs. Liberty County High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Altha Public School vs. Liberty County High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Altha Public School",
+        "Liberty County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Liberty County High School",
+          "core": "liberty county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068781",
+      "stream_id": 2068781,
+      "extension": "ts",
+      "original_name": "NFHS Network 1554: Taylor County High School vs. Trenton High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Taylor County High School vs. Trenton High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Taylor County High School",
+        "Trenton High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Taylor County High School",
+          "core": "taylor county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068777",
+      "stream_id": 2068777,
+      "extension": "ts",
+      "original_name": "NFHS Network 1558: Fideles Christian School vs. South Forsyth High School Varsity Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Fideles Christian School vs. South Forsyth High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Fideles Christian School",
+        "South Forsyth High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Fideles Christian School",
+          "core": "fideles christian",
+          "confidence": 2
+        },
+        {
+          "team": "South Forsyth High School",
+          "core": "south forsyth",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068776",
+      "stream_id": 2068776,
+      "extension": "ts",
+      "original_name": "NFHS Network 1559: Montgomery County High School vs. Bath County High School Freshman Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Montgomery County High School vs. Bath County High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Montgomery County High School",
+        "Bath County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Montgomery County High School",
+          "core": "montgomery county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068775",
+      "stream_id": 2068775,
+      "extension": "ts",
+      "original_name": "NFHS Network 1560: Providence Christian Academy vs. Trinity Prep School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Providence Christian Academy vs. Trinity Prep School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Providence Christian Academy",
+        "Trinity Prep School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Providence Christian Academy",
+          "core": "providence christian academy",
+          "confidence": 2
+        },
+        {
+          "team": "Trinity Prep School",
+          "core": "trinity prep",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068749",
+      "stream_id": 2068749,
+      "extension": "ts",
+      "original_name": "NFHS Network 1585: Terrell Academy vs. Southwest Georgia Academy Varsity Boys And Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Terrell Academy vs. Southwest Georgia Academy Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Terrell Academy",
+        "Southwest Georgia Academy Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Terrell Academy",
+          "core": "terrell academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068730",
+      "stream_id": 2068730,
+      "extension": "ts",
+      "original_name": "NFHS Network 1602: Away vs. Hart County High School Varsity Boys Wrestling @ 10 Dec 07:00 PM ET",
+      "name": "Away vs. Hart County High School Varsity Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Wrestling",
+      "teams": [
+        "Away",
+        "Hart County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Hart County High School",
+          "core": "hart county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068663",
+      "stream_id": 2068663,
+      "extension": "ts",
+      "original_name": "NFHS Network 1666: Heritage Christian Academy vs. Foundation Christian Academy Middle School Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Heritage Christian Academy vs. Foundation Christian Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Heritage Christian Academy",
+        "Foundation Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Heritage Christian Academy",
+          "core": "heritage christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068655",
+      "stream_id": 2068655,
+      "extension": "ts",
+      "original_name": "NFHS Network 1674: Savannah Christian Preparatory School vs. Memorial Day School Middle School Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Savannah Christian Preparatory School vs. Memorial Day School Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Savannah Christian Preparatory School",
+        "Memorial Day School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Memorial Day School",
+          "core": "memorial day",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068639",
+      "stream_id": 2068639,
+      "extension": "ts",
+      "original_name": "NFHS Network 1689: Kendrick High School vs. Harris County High School Junior Varsity Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Kendrick High School vs. Harris County High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Kendrick High School",
+        "Harris County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Kendrick High School",
+          "core": "kendrick",
+          "confidence": 1
+        },
+        {
+          "team": "Harris County High School",
+          "core": "harris county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068629",
+      "stream_id": 2068629,
+      "extension": "ts",
+      "original_name": "NFHS Network 1699: Away vs. Chapel Hill High School Junior Varsity Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Away vs. Chapel Hill High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Away",
+        "Chapel Hill High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Chapel Hill High School",
+          "core": "chapel hill",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068609",
+      "stream_id": 2068609,
+      "extension": "ts",
+      "original_name": "NFHS Network 1719: Cherokee Classical Academy vs. The King's Academy Middle School Boys Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Cherokee Classical Academy vs. The King's Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Cherokee Classical Academy",
+        "The King's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "The King's Academy",
+          "core": "king s academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068600",
+      "stream_id": 2068600,
+      "extension": "ts",
+      "original_name": "NFHS Network 1728: Wayne County High School vs. Lincoln County High School Junior Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Wayne County High School vs. Lincoln County High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Wayne County High School",
+        "Lincoln County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Wayne County High School",
+          "core": "wayne county",
+          "confidence": 2
+        },
+        {
+          "team": "Lincoln County High School",
+          "core": "lincoln county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068564",
+      "stream_id": 2068564,
+      "extension": "ts",
+      "original_name": "NFHS Network 1764: Covenant Academy vs. Fullington Academy Varsity Boys And Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Covenant Academy vs. Fullington Academy Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Covenant Academy",
+        "Fullington Academy Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Covenant Academy",
+          "core": "covenant academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068553",
+      "stream_id": 2068553,
+      "extension": "ts",
+      "original_name": "NFHS Network 1775: St. Pius X High School vs. Hope Christian High School Freshman Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "St. Pius X High School vs. Hope Christian High School Freshman Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "St. Pius X High School",
+        "Hope Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "St. Pius X High School",
+          "core": "st pius x",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068549",
+      "stream_id": 2068549,
+      "extension": "ts",
+      "original_name": "NFHS Network 1779: East Canton vs. Central Christian High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "East Canton vs. Central Christian High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "East Canton",
+        "Central Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Central Christian High School",
+          "core": "central christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068511",
+      "stream_id": 2068511,
+      "extension": "ts",
+      "original_name": "NFHS Network 1817: Forbush High School vs. North Forsyth High School Varsity Girls Basketball @ 10 Dec 07:00 PM ET",
+      "name": "Forbush High School vs. North Forsyth High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:00:00.000-05:00",
+      "stop": "2026-12-10T21:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Forbush High School",
+        "North Forsyth High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Forsyth High School",
+          "core": "north forsyth",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068464",
+      "stream_id": 2068464,
+      "extension": "ts",
+      "original_name": "NFHS Network 1864: Unity Christian School vs. Dominion Christian School Varsity Boys Basketball @ 10 Dec 07:15 PM ET",
+      "name": "Unity Christian School vs. Dominion Christian School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:15:00.000-05:00",
+      "stop": "2026-12-10T21:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Unity Christian School",
+        "Dominion Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Unity Christian School",
+          "core": "unity christian",
+          "confidence": 2
+        },
+        {
+          "team": "Dominion Christian School",
+          "core": "dominion christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068459",
+      "stream_id": 2068459,
+      "extension": "ts",
+      "original_name": "NFHS Network 1869: North Oconee High School vs. Oconee County High School Freshman Boys Basketball @ 10 Dec 07:15 PM ET",
+      "name": "North Oconee High School vs. Oconee County High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:15:00.000-05:00",
+      "stop": "2026-12-10T21:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "North Oconee High School",
+        "Oconee County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Oconee High School",
+          "core": "north oconee",
+          "confidence": 2
+        },
+        {
+          "team": "Oconee County High School",
+          "core": "oconee county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068449",
+      "stream_id": 2068449,
+      "extension": "ts",
+      "original_name": "NFHS Network 1878: Fulton Science Academy vs. Fideles Christian School Middle School Girls Basketball @ 10 Dec 07:15 PM ET",
+      "name": "Fulton Science Academy vs. Fideles Christian School Middle School Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:15:00.000-05:00",
+      "stop": "2026-12-10T21:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Fulton Science Academy",
+        "Fideles Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Fulton Science Academy",
+          "core": "fulton science academy",
+          "confidence": 2
+        },
+        {
+          "team": "Fideles Christian School",
+          "core": "fideles christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068438",
+      "stream_id": 2068438,
+      "extension": "ts",
+      "original_name": "NFHS Network 1889: Central Christian School vs. South Baldwin Christian Academy Varsity Boys And Girls Basketball @ 10 Dec 07:25 PM ET",
+      "name": "Central Christian School vs. South Baldwin Christian Academy Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:25:00.000-05:00",
+      "stop": "2026-12-10T21:55:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Central Christian School",
+        "South Baldwin Christian Academy Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Central Christian School",
+          "core": "central christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068406",
+      "stream_id": 2068406,
+      "extension": "ts",
+      "original_name": "NFHS Network 1920: Johnson County High School vs. Unaka High School Varsity Boys And Girls Basketball @ 10 Dec 07:30 PM ET",
+      "name": "Johnson County High School vs. Unaka High School Varsity Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Johnson County High School",
+        "Unaka High School Varsity Boys And"
+      ],
+      "matched_schools": [
+        {
+          "team": "Johnson County High School",
+          "core": "johnson county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068369",
+      "stream_id": 2068369,
+      "extension": "ts",
+      "original_name": "NFHS Network 1957: Heritage Christian Academy vs. Liberty Common High School Junior Varsity Girls Basketball @ 10 Dec 07:30 PM ET",
+      "name": "Heritage Christian Academy vs. Liberty Common High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Heritage Christian Academy",
+        "Liberty Common High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Heritage Christian Academy",
+          "core": "heritage christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068356",
+      "stream_id": 2068356,
+      "extension": "ts",
+      "original_name": "NFHS Network 1970: St. John Bosco Academy Middle School Boys Basketball @ 10 Dec 07:30 PM ET",
+      "name": "St. John Bosco Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "St. John Bosco Academy"
       ],
       "matched_schools": [
         {
@@ -114,18 +3413,250 @@
       }
     },
     {
-      "id": "ga-nfhs-2067877",
-      "stream_id": 2067877,
+      "id": "ga-nfhs-2068353",
+      "stream_id": 2068353,
       "extension": "ts",
-      "original_name": "NFHS Network 2446: Grace Christian Academy vs. Franklin Road Academy Middle School Boys Basketball @ 9 Dec 09:30 PM ET",
-      "name": "Grace Christian Academy vs. Franklin Road Academy Middle School Boys Basketball",
+      "original_name": "NFHS Network 1973: Arendell Parrott Academy vs. Wayne Christian School Varsity Boys Basketball @ 10 Dec 07:30 PM ET",
+      "name": "Arendell Parrott Academy vs. Wayne Christian School Varsity Boys Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T21:30:00.000-05:00",
-      "stop": "2026-12-10T00:00:00.000-05:00",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Arendell Parrott Academy",
+        "Wayne Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Wayne Christian School",
+          "core": "wayne christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068311",
+      "stream_id": 2068311,
+      "extension": "ts",
+      "original_name": "NFHS Network 2015: None Concordia Christian Academy vs Heritage Christian School @ 10 Dec 07:30 PM ET",
+      "name": "None Concordia Christian Academy vs Heritage Christian School",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "High School Sports",
+      "teams": [
+        "Concordia Christian Academy",
+        "Heritage Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Heritage Christian School",
+          "core": "heritage christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068285",
+      "stream_id": 2068285,
+      "extension": "ts",
+      "original_name": "NFHS Network 2041: Ariton High School vs. Providence Christian School Varsity Girls Basketball @ 10 Dec 07:30 PM ET",
+      "name": "Ariton High School vs. Providence Christian School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Ariton High School",
+        "Providence Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Providence Christian School",
+          "core": "providence christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068243",
+      "stream_id": 2068243,
+      "extension": "ts",
+      "original_name": "NFHS Network 2083: Racine Case High School vs. Union Grove High School Junior Varsity Girls Basketball @ 10 Dec 07:30 PM ET",
+      "name": "Racine Case High School vs. Union Grove High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Racine Case High School",
+        "Union Grove High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Union Grove High School",
+          "core": "union grove",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068174",
+      "stream_id": 2068174,
+      "extension": "ts",
+      "original_name": "NFHS Network 2152: Carolina Friends School vs. Crossroads Christian School Varsity Boys Basketball @ 10 Dec 07:30 PM ET",
+      "name": "Carolina Friends School vs. Crossroads Christian School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Carolina Friends School",
+        "Crossroads Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Crossroads Christian School",
+          "core": "crossroads christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2068120",
+      "stream_id": 2068120,
+      "extension": "ts",
+      "original_name": "NFHS Network 2206: South Christian High School vs. Unity Christian High School Junior Varsity Boys Basketball @ 10 Dec 07:30 PM ET",
+      "name": "South Christian High School vs. Unity Christian High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T19:30:00.000-05:00",
+      "stop": "2026-12-10T22:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "South Christian High School",
+        "Unity Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Unity Christian High School",
+          "core": "unity christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067988",
+      "stream_id": 2067988,
+      "extension": "ts",
+      "original_name": "NFHS Network 2338: Hart County High School vs. Larue County High School Freshman Boys Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Hart County High School vs. Larue County High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Hart County High School",
+        "Larue County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Hart County High School",
+          "core": "hart county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067984",
+      "stream_id": 2067984,
+      "extension": "ts",
+      "original_name": "NFHS Network 2342: Legacy Christian Academy High School vs. Calvary Christian School Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Legacy Christian Academy High School vs. Calvary Christian School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Legacy Christian Academy High School",
+        "Calvary Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Calvary Christian School",
+          "core": "calvary christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067983",
+      "stream_id": 2067983,
+      "extension": "ts",
+      "original_name": "NFHS Network 2343: Grace Christian Academy vs. Columbia Academy Varsity Boys Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Grace Christian Academy vs. Columbia Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
       "sport": "Basketball",
       "teams": [
         "Grace Christian Academy",
-        "Franklin Road Academy"
+        "Columbia Academy"
       ],
       "matched_schools": [
         {
@@ -143,18 +3674,851 @@
       }
     },
     {
-      "id": "ga-nfhs-2067876",
-      "stream_id": 2067876,
+      "id": "ga-nfhs-2067967",
+      "stream_id": 2067967,
       "extension": "ts",
-      "original_name": "NFHS Network 2447: Damascus Christian High School vs. Horizon Christian School Varsity Girls Basketball @ 9 Dec 09:30 PM ET",
-      "name": "Damascus Christian High School vs. Horizon Christian School Varsity Girls Basketball",
+      "original_name": "NFHS Network 2359: Victory Baptist School vs. Westminster Christian Academy Varsity Boys Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Victory Baptist School vs. Westminster Christian Academy Varsity Boys Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T21:30:00.000-05:00",
-      "stop": "2026-12-10T00:00:00.000-05:00",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
       "sport": "Basketball",
       "teams": [
-        "Damascus Christian High School",
-        "Horizon Christian School"
+        "Victory Baptist School",
+        "Westminster Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Victory Baptist School",
+          "core": "victory baptist",
+          "confidence": 2
+        },
+        {
+          "team": "Westminster Christian Academy",
+          "core": "westminster christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067949",
+      "stream_id": 2067949,
+      "extension": "ts",
+      "original_name": "NFHS Network 2377: Weber School vs. The Walker School Varsity Boys Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Weber School vs. The Walker School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Weber School",
+        "The Walker School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Weber School",
+          "core": "weber",
+          "confidence": 1
+        },
+        {
+          "team": "The Walker School",
+          "core": "walker",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067892",
+      "stream_id": 2067892,
+      "extension": "ts",
+      "original_name": "NFHS Network 2432: Stewart County High School vs. Waverly Central High School Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Stewart County High School vs. Waverly Central High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Stewart County High School",
+        "Waverly Central High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Stewart County High School",
+          "core": "stewart county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067803",
+      "stream_id": 2067803,
+      "extension": "ts",
+      "original_name": "NFHS Network 2515: Montgomery County High School vs. Bath County High School Junior Varsity Boys Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Montgomery County High School vs. Bath County High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Montgomery County High School",
+        "Bath County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Montgomery County High School",
+          "core": "montgomery county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067733",
+      "stream_id": 2067733,
+      "extension": "ts",
+      "original_name": "NFHS Network 2584: Webster County High School vs. Madisonville North Hopkins High School Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Webster County High School vs. Madisonville North Hopkins High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Webster County High School",
+        "Madisonville North Hopkins High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Webster County High School",
+          "core": "webster county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067691",
+      "stream_id": 2067691,
+      "extension": "ts",
+      "original_name": "NFHS Network 2626: Mt. Vernon High School vs. Highland High School Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Mt. Vernon High School vs. Highland High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mt. Vernon High School",
+        "Highland High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mt. Vernon High School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067683",
+      "stream_id": 2067683,
+      "extension": "ts",
+      "original_name": "NFHS Network 2634: Fayette County High School vs. South Lamar High School Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Fayette County High School vs. South Lamar High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Fayette County High School",
+        "South Lamar High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Fayette County High School",
+          "core": "fayette county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067600",
+      "stream_id": 2067600,
+      "extension": "ts",
+      "original_name": "NFHS Network 2714: Mountain View High School vs. Wellington High School Junior Varsity Boys Wrestling @ 10 Dec 08:00 PM ET",
+      "name": "Mountain View High School vs. Wellington High School Junior Varsity Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Wrestling",
+      "teams": [
+        "Mountain View High School",
+        "Wellington High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067593",
+      "stream_id": 2067593,
+      "extension": "ts",
+      "original_name": "NFHS Network 2720: Signal Mountain Middle High School vs. Marion County High School Varsity Boys Wrestling @ 10 Dec 08:00 PM ET",
+      "name": "Signal Mountain Middle High School vs. Marion County High School Varsity Boys Wrestling",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Wrestling",
+      "teams": [
+        "Signal Mountain Middle High School",
+        "Marion County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Marion County High School",
+          "core": "marion county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067459",
+      "stream_id": 2067459,
+      "extension": "ts",
+      "original_name": "NFHS Network 2854: Friendship Christian School vs. Davidson Academy Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Friendship Christian School vs. Davidson Academy Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Friendship Christian School",
+        "Davidson Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Friendship Christian School",
+          "core": "friendship christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067411",
+      "stream_id": 2067411,
+      "extension": "ts",
+      "original_name": "NFHS Network 2902: Mount Vernon High School vs. East Jefferson Rivals Junior Varsity Girls Basketball @ 10 Dec 08:00 PM ET",
+      "name": "Mount Vernon High School vs. East Jefferson Rivals Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:00:00.000-05:00",
+      "stop": "2026-12-10T22:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mount Vernon High School",
+        "East Jefferson Rivals"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mount Vernon High School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067393",
+      "stream_id": 2067393,
+      "extension": "ts",
+      "original_name": "NFHS Network 2920: Price Middle School vs. B.E.S.T. Academy Middle School Boys Basketball @ 10 Dec 08:10 PM ET",
+      "name": "Price Middle School vs. B.E.S.T. Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:10:00.000-05:00",
+      "stop": "2026-12-10T22:40:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Price",
+        "B.E.S.T. Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "B.E.S.T. Academy",
+          "core": "b e s t academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067375",
+      "stream_id": 2067375,
+      "extension": "ts",
+      "original_name": "NFHS Network 2938: Frederica Academy vs. Pinewood Christian Academy Varsity Boys Basketball @ 10 Dec 08:15 PM ET",
+      "name": "Frederica Academy vs. Pinewood Christian Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:15:00.000-05:00",
+      "stop": "2026-12-10T22:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Frederica Academy",
+        "Pinewood Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Frederica Academy",
+          "core": "frederica academy",
+          "confidence": 2
+        },
+        {
+          "team": "Pinewood Christian Academy",
+          "core": "pinewood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067333",
+      "stream_id": 2067333,
+      "extension": "ts",
+      "original_name": "NFHS Network 2980: Sulligent High School vs. Marion County High School Junior Varsity Boys Basketball @ 10 Dec 08:15 PM ET",
+      "name": "Sulligent High School vs. Marion County High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:15:00.000-05:00",
+      "stop": "2026-12-10T22:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Sulligent High School",
+        "Marion County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Marion County High School",
+          "core": "marion county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067321",
+      "stream_id": 2067321,
+      "extension": "ts",
+      "original_name": "NFHS Network 2992: Anchor Christian Academy vs. Veritas Academy Varsity Boys Basketball @ 10 Dec 08:25 PM ET",
+      "name": "Anchor Christian Academy vs. Veritas Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:25:00.000-05:00",
+      "stop": "2026-12-10T22:55:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Anchor Christian Academy",
+        "Veritas Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Veritas Academy",
+          "core": "veritas academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067294",
+      "stream_id": 2067294,
+      "extension": "ts",
+      "original_name": "NFHS Network 3019: Wayne County High School vs. Lincoln County High School Varsity Girls Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Wayne County High School vs. Lincoln County High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Wayne County High School",
+        "Lincoln County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Wayne County High School",
+          "core": "wayne county",
+          "confidence": 2
+        },
+        {
+          "team": "Lincoln County High School",
+          "core": "lincoln county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067258",
+      "stream_id": 2067258,
+      "extension": "ts",
+      "original_name": "NFHS Network 3055: Ridgeland High School vs. Oakwood Christian Academy Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Ridgeland High School vs. Oakwood Christian Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Ridgeland High School",
+        "Oakwood Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Ridgeland High School",
+          "core": "ridgeland",
+          "confidence": 1
+        },
+        {
+          "team": "Oakwood Christian Academy",
+          "core": "oakwood christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067255",
+      "stream_id": 2067255,
+      "extension": "ts",
+      "original_name": "NFHS Network 3058: Forbush High School vs. North Forsyth High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Forbush High School vs. North Forsyth High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Forbush High School",
+        "North Forsyth High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "North Forsyth High School",
+          "core": "north forsyth",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067214",
+      "stream_id": 2067214,
+      "extension": "ts",
+      "original_name": "NFHS Network 3099: New Hampstead High School vs. Islands High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "New Hampstead High School vs. Islands High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "New Hampstead High School",
+        "Islands High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "New Hampstead High School",
+          "core": "new hampstead",
+          "confidence": 2
+        },
+        {
+          "team": "Islands High School",
+          "core": "islands",
+          "confidence": 1
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067211",
+      "stream_id": 2067211,
+      "extension": "ts",
+      "original_name": "NFHS Network 3102: St. Pius X High School vs. Hope Christian High School Freshman Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "St. Pius X High School vs. Hope Christian High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "St. Pius X High School",
+        "Hope Christian High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "St. Pius X High School",
+          "core": "st pius x",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067195",
+      "stream_id": 2067195,
+      "extension": "ts",
+      "original_name": "NFHS Network 3117: Warren County High School vs. Skyline High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Warren County High School vs. Skyline High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Warren County High School",
+        "Skyline High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Warren County High School",
+          "core": "warren county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067161",
+      "stream_id": 2067161,
+      "extension": "ts",
+      "original_name": "NFHS Network 3151: Hart County High School vs. Cedar Shoals High School Junior Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Hart County High School vs. Cedar Shoals High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Hart County High School",
+        "Cedar Shoals High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Hart County High School",
+          "core": "hart county",
+          "confidence": 2
+        },
+        {
+          "team": "Cedar Shoals High School",
+          "core": "cedar shoals",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067149",
+      "stream_id": 2067149,
+      "extension": "ts",
+      "original_name": "NFHS Network 3163: Altha Public School vs. Liberty County High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Altha Public School vs. Liberty County High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Altha Public School",
+        "Liberty County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Liberty County High School",
+          "core": "liberty county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067089",
+      "stream_id": 2067089,
+      "extension": "ts",
+      "original_name": "NFHS Network 3223: Providence Christian Academy vs. Trinity Prep School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Providence Christian Academy vs. Trinity Prep School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Providence Christian Academy",
+        "Trinity Prep School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Providence Christian Academy",
+          "core": "providence christian academy",
+          "confidence": 2
+        },
+        {
+          "team": "Trinity Prep School",
+          "core": "trinity prep",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067071",
+      "stream_id": 2067071,
+      "extension": "ts",
+      "original_name": "NFHS Network 3241: St. Pius X Catholic High School vs. Mt. Bethel Christian Academy Middle School Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "St. Pius X Catholic High School vs. Mt. Bethel Christian Academy Middle School Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "St. Pius X Catholic High School",
+        "Mt. Bethel Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mt. Bethel Christian Academy",
+          "core": "mt bethel christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067068",
+      "stream_id": 2067068,
+      "extension": "ts",
+      "original_name": "NFHS Network 3244: Trinity Christian School vs. Robert Toombs Christian Academy Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Trinity Christian School vs. Robert Toombs Christian Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Trinity Christian School",
+        "Robert Toombs Christian Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Trinity Christian School",
+          "core": "trinity christian",
+          "confidence": 1
+        },
+        {
+          "team": "Robert Toombs Christian Academy",
+          "core": "robert toombs christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2067000",
+      "stream_id": 2067000,
+      "extension": "ts",
+      "original_name": "NFHS Network 3312: Edmund Burke Academy vs. John Hancock Academy Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "name": "Edmund Burke Academy vs. John Hancock Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:30:00.000-05:00",
+      "stop": "2026-12-10T23:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Edmund Burke Academy",
+        "John Hancock Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Edmund Burke Academy",
+          "core": "edmund burke academy",
+          "confidence": 2
+        },
+        {
+          "team": "John Hancock Academy",
+          "core": "john hancock academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066956",
+      "stream_id": 2066956,
+      "extension": "ts",
+      "original_name": "NFHS Network 3356: Horizon Christian School vs. Trout Lake School District Middle School Boys And Girls Basketball @ 10 Dec 08:55 PM ET",
+      "name": "Horizon Christian School vs. Trout Lake School District Middle School Boys And Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T20:55:00.000-05:00",
+      "stop": "2026-12-10T23:25:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Horizon Christian School",
+        "Trout Lake School District Middle School Boys And"
       ],
       "matched_schools": [
         {
@@ -172,18 +4536,627 @@
       }
     },
     {
-      "id": "ga-nfhs-2067588",
-      "stream_id": 2067588,
+      "id": "ga-nfhs-2066918",
+      "stream_id": 2066918,
       "extension": "ts",
-      "original_name": "NFHS Network 2725: St. John Bosco Academy vs. Salmon River High School Varsity Boys Basketball @ 9 Dec 10:00 PM ET",
-      "name": "St. John Bosco Academy vs. Salmon River High School Varsity Boys Basketball",
+      "original_name": "NFHS Network 3394: Fremont High School vs. The King's Academy Varsity Boys Soccer @ 10 Dec 09:00 PM ET",
+      "name": "Fremont High School vs. The King's Academy Varsity Boys Soccer",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T22:00:00.000-05:00",
-      "stop": "2026-12-10T00:30:00.000-05:00",
+      "start": "2026-12-10T21:00:00.000-05:00",
+      "stop": "2026-12-10T23:30:00.000-05:00",
+      "sport": "Soccer",
+      "teams": [
+        "Fremont High School",
+        "The King's Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "The King's Academy",
+          "core": "king s academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066901",
+      "stream_id": 2066901,
+      "extension": "ts",
+      "original_name": "NFHS Network 3411: Mount Vernon High School vs. Oak Harbor High School Junior Varsity Girls Flag Football @ 10 Dec 09:00 PM ET",
+      "name": "Mount Vernon High School vs. Oak Harbor High School Junior Varsity Girls Flag Football",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:00:00.000-05:00",
+      "stop": "2026-12-11T00:30:00.000-05:00",
+      "sport": "Flag Football",
+      "teams": [
+        "Mount Vernon High School",
+        "Oak Harbor High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mount Vernon High School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066835",
+      "stream_id": 2066835,
+      "extension": "ts",
+      "original_name": "NFHS Network 3477: Ariton High School vs. Providence Christian School Varsity Boys Basketball @ 10 Dec 09:00 PM ET",
+      "name": "Ariton High School vs. Providence Christian School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:00:00.000-05:00",
+      "stop": "2026-12-10T23:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Ariton High School",
+        "Providence Christian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Providence Christian School",
+          "core": "providence christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066809",
+      "stream_id": 2066809,
+      "extension": "ts",
+      "original_name": "NFHS Network 3503: Centaurus High School vs. Mountain View High School Varsity Girls Basketball @ 10 Dec 09:00 PM ET",
+      "name": "Centaurus High School vs. Mountain View High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:00:00.000-05:00",
+      "stop": "2026-12-10T23:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Centaurus High School",
+        "Mountain View High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066746",
+      "stream_id": 2066746,
+      "extension": "ts",
+      "original_name": "NFHS Network 3563: Mountain View High School vs. Pueblo Central High School Varsity Boys Basketball @ 10 Dec 09:00 PM ET",
+      "name": "Mountain View High School vs. Pueblo Central High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:00:00.000-05:00",
+      "stop": "2026-12-10T23:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mountain View High School",
+        "Pueblo Central High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066647",
+      "stream_id": 2066647,
+      "extension": "ts",
+      "original_name": "NFHS Network 3659: Hart County High School vs. Larue County High School Junior Varsity Boys Basketball @ 10 Dec 09:00 PM ET",
+      "name": "Hart County High School vs. Larue County High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:00:00.000-05:00",
+      "stop": "2026-12-10T23:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Hart County High School",
+        "Larue County High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Hart County High School",
+          "core": "hart county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066599",
+      "stream_id": 2066599,
+      "extension": "ts",
+      "original_name": "NFHS Network 3707: Mountain View High School vs. Battle Ground High School Junior Varsity Girls Basketball @ 10 Dec 09:15 PM ET",
+      "name": "Mountain View High School vs. Battle Ground High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:15:00.000-05:00",
+      "stop": "2026-12-10T23:45:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mountain View High School",
+        "Battle Ground High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066550",
+      "stream_id": 2066550,
+      "extension": "ts",
+      "original_name": "NFHS Network 3756: Friendship Christian School vs. Davidson Academy Varsity Boys Basketball @ 10 Dec 09:30 PM ET",
+      "name": "Friendship Christian School vs. Davidson Academy Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:30:00.000-05:00",
+      "stop": "2026-12-11T00:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Friendship Christian School",
+        "Davidson Academy"
+      ],
+      "matched_schools": [
+        {
+          "team": "Friendship Christian School",
+          "core": "friendship christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066480",
+      "stream_id": 2066480,
+      "extension": "ts",
+      "original_name": "NFHS Network 3822: Fayette County High School vs. South Lamar High School Varsity Boys Basketball @ 10 Dec 09:30 PM ET",
+      "name": "Fayette County High School vs. South Lamar High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:30:00.000-05:00",
+      "stop": "2026-12-11T00:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Fayette County High School",
+        "South Lamar High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Fayette County High School",
+          "core": "fayette county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066473",
+      "stream_id": 2066473,
+      "extension": "ts",
+      "original_name": "NFHS Network 3828: Mountain View High School vs. Fort Vancouver High School Junior Varsity Boys Basketball @ 10 Dec 09:30 PM ET",
+      "name": "Mountain View High School vs. Fort Vancouver High School Junior Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:30:00.000-05:00",
+      "stop": "2026-12-11T00:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mountain View High School",
+        "Fort Vancouver High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066455",
+      "stream_id": 2066455,
+      "extension": "ts",
+      "original_name": "NFHS Network 3845: Mount Vernon High School vs. East Jefferson Rivals Varsity Girls Basketball @ 10 Dec 09:30 PM ET",
+      "name": "Mount Vernon High School vs. East Jefferson Rivals Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:30:00.000-05:00",
+      "stop": "2026-12-11T00:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mount Vernon High School",
+        "East Jefferson Rivals"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mount Vernon High School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066430",
+      "stream_id": 2066430,
+      "extension": "ts",
+      "original_name": "NFHS Network 3868: Stewart County High School vs. Waverly Central High School Varsity Boys Basketball @ 10 Dec 09:30 PM ET",
+      "name": "Stewart County High School vs. Waverly Central High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:30:00.000-05:00",
+      "stop": "2026-12-11T00:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Stewart County High School",
+        "Waverly Central High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Stewart County High School",
+          "core": "stewart county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066366",
+      "stream_id": 2066366,
+      "extension": "ts",
+      "original_name": "NFHS Network 3932: Mount Vernon High School vs. Mariner High School Freshman Boys Basketball @ 10 Dec 09:40 PM ET",
+      "name": "Mount Vernon High School vs. Mariner High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T21:40:00.000-05:00",
+      "stop": "2026-12-11T00:10:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mount Vernon High School",
+        "Mariner High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mount Vernon High School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066322",
+      "stream_id": 2066322,
+      "extension": "ts",
+      "original_name": "NFHS Network 3976: Horizon Christian High School vs. Delphian School Varsity Girls Basketball @ 10 Dec 10:00 PM ET",
+      "name": "Horizon Christian High School vs. Delphian School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T22:00:00.000-05:00",
+      "stop": "2026-12-11T00:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Horizon Christian High School",
+        "Delphian School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Horizon Christian High School",
+          "core": "horizon christian",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066284",
+      "stream_id": 2066284,
+      "extension": "ts",
+      "original_name": "NFHS Network 4014: Kimberly High School vs. Mountain View High School Junior Varsity Girls Basketball @ 10 Dec 10:00 PM ET",
+      "name": "Kimberly High School vs. Mountain View High School Junior Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T22:00:00.000-05:00",
+      "stop": "2026-12-11T00:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Kimberly High School",
+        "Mountain View High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066213",
+      "stream_id": 2066213,
+      "extension": "ts",
+      "original_name": "NFHS Network 4082: Warren County High School vs. Tullahoma High School Freshman Boys Basketball @ 10 Dec 10:00 PM ET",
+      "name": "Warren County High School vs. Tullahoma High School Freshman Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T22:00:00.000-05:00",
+      "stop": "2026-12-11T00:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Warren County High School",
+        "Tullahoma High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Warren County High School",
+          "core": "warren county",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066179",
+      "stream_id": 2066179,
+      "extension": "ts",
+      "original_name": "NFHS Network 4113: Marina High School vs. St Francis High School Varsity Girls Basketball @ 10 Dec 10:00 PM ET",
+      "name": "Marina High School vs. St Francis High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T22:00:00.000-05:00",
+      "stop": "2026-12-11T00:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Marina High School",
+        "St Francis High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "St Francis High School",
+          "core": "st francis",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066107",
+      "stream_id": 2066107,
+      "extension": "ts",
+      "original_name": "NFHS Network 4181: Mount Vernon High School vs. Oak Harbor High School Varsity Girls Flag Football @ 10 Dec 10:15 PM ET",
+      "name": "Mount Vernon High School vs. Oak Harbor High School Varsity Girls Flag Football",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T22:15:00.000-05:00",
+      "stop": "2026-12-11T01:45:00.000-05:00",
+      "sport": "Flag Football",
+      "teams": [
+        "Mount Vernon High School",
+        "Oak Harbor High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mount Vernon High School",
+          "core": "mt vernon",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2066072",
+      "stream_id": 2066072,
+      "extension": "ts",
+      "original_name": "NFHS Network 4215: Grace Christian Academy vs. Roseland University Preparatory Varsity Boys Basketball @ 10 Dec 10:30 PM ET",
+      "name": "Grace Christian Academy vs. Roseland University Preparatory Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T22:30:00.000-05:00",
+      "stop": "2026-12-11T01:00:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Grace Christian Academy",
+        "Roseland University Preparatory"
+      ],
+      "matched_schools": [
+        {
+          "team": "Grace Christian Academy",
+          "core": "grace christian academy",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2065977",
+      "stream_id": 2065977,
+      "extension": "ts",
+      "original_name": "NFHS Network 4310: Battle Ground High School vs. Mountain View High School Varsity Girls Basketball @ 10 Dec 11:00 PM ET",
+      "name": "Battle Ground High School vs. Mountain View High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T23:00:00.000-05:00",
+      "stop": "2026-12-11T01:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Battle Ground High School",
+        "Mountain View High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2065970",
+      "stream_id": 2065970,
+      "extension": "ts",
+      "original_name": "NFHS Network 4317: Mountain View High School vs. Fort Vancouver High School Varsity Boys Basketball @ 10 Dec 11:00 PM ET",
+      "name": "Mountain View High School vs. Fort Vancouver High School Varsity Boys Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T23:00:00.000-05:00",
+      "stop": "2026-12-11T01:30:00.000-05:00",
+      "sport": "Basketball",
+      "teams": [
+        "Mountain View High School",
+        "Fort Vancouver High School"
+      ],
+      "matched_schools": [
+        {
+          "team": "Mountain View High School",
+          "core": "mountain view",
+          "confidence": 2
+        }
+      ],
+      "playback_verification": {
+        "status": "unverified",
+        "checked_at": null,
+        "last_video_at": null,
+        "reason": null,
+        "matchup_confirmed": false
+      }
+    },
+    {
+      "id": "ga-nfhs-2065908",
+      "stream_id": 2065908,
+      "extension": "ts",
+      "original_name": "NFHS Network 4378: St. John Bosco Academy vs. Kendrick Senior High School Varsity Girls Basketball @ 10 Dec 11:00 PM ET",
+      "name": "St. John Bosco Academy vs. Kendrick Senior High School Varsity Girls Basketball",
+      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
+      "start": "2026-12-10T23:00:00.000-05:00",
+      "stop": "2026-12-11T01:30:00.000-05:00",
       "sport": "Basketball",
       "teams": [
         "St. John Bosco Academy",
-        "Salmon River High School"
+        "Kendrick Senior High School"
       ],
       "matched_schools": [
         {
@@ -201,23 +5174,23 @@
       }
     },
     {
-      "id": "ga-nfhs-2067414",
-      "stream_id": 2067414,
+      "id": "ga-nfhs-2065843",
+      "stream_id": 2065843,
       "extension": "ts",
-      "original_name": "NFHS Network 2899: Damascus Christian High School vs. Horizon Christian School Varsity Boys Basketball @ 9 Dec 11:00 PM ET",
-      "name": "Damascus Christian High School vs. Horizon Christian School Varsity Boys Basketball",
+      "original_name": "NFHS Network 4443: Mount Vernon High School vs. Mariner High School Varsity Boys Basketball @ 10 Dec 11:15 PM ET",
+      "name": "Mount Vernon High School vs. Mariner High School Varsity Boys Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-09T23:00:00.000-05:00",
-      "stop": "2026-12-10T01:30:00.000-05:00",
+      "start": "2026-12-10T23:15:00.000-05:00",
+      "stop": "2026-12-11T01:45:00.000-05:00",
       "sport": "Basketball",
       "teams": [
-        "Damascus Christian High School",
-        "Horizon Christian School"
+        "Mount Vernon High School",
+        "Mariner High School"
       ],
       "matched_schools": [
         {
-          "team": "Horizon Christian School",
-          "core": "horizon christian",
+          "team": "Mount Vernon High School",
+          "core": "mt vernon",
           "confidence": 2
         }
       ],
@@ -230,93 +5203,33 @@
       }
     },
     {
-      "id": "ga-nfhs-2067282",
-      "stream_id": 2067282,
+      "id": "ga-nfhs-2065806",
+      "stream_id": 2065806,
       "extension": "ts",
-      "original_name": "NFHS Network 3031: Mountain View High School vs. Pueblo Central High School Varsity Boys Basketball @ 10 Dec 03:01 AM ET",
-      "name": "Mountain View High School vs. Pueblo Central High School Varsity Boys Basketball",
+      "original_name": "NFHS Network 4480: St. John Bosco Academy vs. Kendrick Senior High School Varsity Boys Basketball @ 10 Dec 11:30 PM ET",
+      "name": "St. John Bosco Academy vs. Kendrick Senior High School Varsity Boys Basketball",
       "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-10T03:01:00.000-05:00",
-      "stop": "2026-12-10T05:31:00.000-05:00",
+      "start": "2026-12-10T23:30:00.000-05:00",
+      "stop": "2026-12-11T02:00:00.000-05:00",
       "sport": "Basketball",
       "teams": [
-        "Mountain View High School",
-        "Pueblo Central High School"
+        "St. John Bosco Academy",
+        "Kendrick Senior High School"
       ],
       "matched_schools": [
         {
-          "team": "Mountain View High School",
-          "core": "mountain view",
+          "team": "St. John Bosco Academy",
+          "core": "st john bosco academy",
           "confidence": 2
         }
       ],
       "playback_verification": {
         "status": "unverified",
-        "checked_at": "2026-12-10T10:20:57.244Z",
+        "checked_at": null,
         "last_video_at": null,
-        "reason": "network_error",
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2067281",
-      "stream_id": 2067281,
-      "extension": "ts",
-      "original_name": "NFHS Network 3032: Fort Collins High School vs. Heritage Christian Academy Freshman Girls Basketball @ 10 Dec 03:01 AM ET",
-      "name": "Fort Collins High School vs. Heritage Christian Academy Freshman Girls Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-10T03:01:00.000-05:00",
-      "stop": "2026-12-10T05:31:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "Fort Collins High School",
-        "Heritage Christian Academy"
-      ],
-      "matched_schools": [
-        {
-          "team": "Heritage Christian Academy",
-          "core": "heritage christian academy",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-10T10:20:57.365Z",
-        "last_video_at": null,
-        "reason": "network_error",
-        "matchup_confirmed": false
-      }
-    },
-    {
-      "id": "ga-nfhs-2067276",
-      "stream_id": 2067276,
-      "extension": "ts",
-      "original_name": "NFHS Network 3037: Stone Mountain High School vs. Buford High School Varsity Boys Riflery @ 10 Dec 05:00 AM ET",
-      "name": "Stone Mountain High School vs. Buford High School Varsity Boys Riflery",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-10T05:00:00.000-05:00",
-      "stop": "2026-12-10T08:00:00.000-05:00",
-      "sport": "High School Sports",
-      "teams": [
-        "Stone Mountain High School",
-        "Buford High School Varsity Boys Riflery"
-      ],
-      "matched_schools": [
-        {
-          "team": "Stone Mountain High School",
-          "core": "stone mountain",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": "2026-12-10T10:20:57.796Z",
-        "last_video_at": null,
-        "reason": "video_not_decodable",
+        "reason": null,
         "matchup_confirmed": false
       }
     }
-  ],
-  "playback_checked_at": "2026-12-10T10:20:57.796Z",
-  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
+  ]
 }
