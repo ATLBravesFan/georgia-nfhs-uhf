@@ -1,45 +1,24 @@
 {
   "version": 1,
   "streams": {
-    "2070032": {
-      "original_name": "NFHS Network 331: Thomas County Central High School vs. Colquitt County High School Junior Varsity Boys Basketball @ 8 Dec 05:15 PM ET",
-      "last_checked_at": "2026-12-08T22:09:31.707Z",
+    "2067276": {
+      "original_name": "NFHS Network 3037: Stone Mountain High School vs. Buford High School Varsity Boys Riflery @ 10 Dec 05:00 AM ET",
+      "last_checked_at": "2026-12-10T10:20:57.796Z",
       "last_result": "video_not_decodable",
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070118": {
-      "original_name": "NFHS Network 245: Pierce County High School vs. Bacon County High School Junior Varsity Girls Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:31.409Z",
-      "last_result": "video_not_decodable",
+    "2067281": {
+      "original_name": "NFHS Network 3032: Fort Collins High School vs. Heritage Christian Academy Freshman Girls Basketball @ 10 Dec 03:01 AM ET",
+      "last_checked_at": "2026-12-10T10:20:57.365Z",
+      "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070180": {
-      "original_name": "NFHS Network 183: Calvary Christian Academy vs. Tiftarea Academy Junior Varsity Boys Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:49.803Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070181": {
-      "original_name": "NFHS Network 182: J. F. Webb High School vs. Crossroads Christian School Junior Varsity Boys Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:48.740Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070201": {
-      "original_name": "NFHS Network 162: King's Academy vs. Thomas Sumter Academy Junior Varsity Girls Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:47.896Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070206": {
-      "original_name": "NFHS Network 157: Grace Christian Academy vs. Richard Winn Academy Middle School Girls Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:46.136Z",
-      "last_result": "video_not_decodable",
+    "2067282": {
+      "original_name": "NFHS Network 3031: Mountain View High School vs. Pueblo Central High School Varsity Boys Basketball @ 10 Dec 03:01 AM ET",
+      "last_checked_at": "2026-12-10T10:20:57.244Z",
+      "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
     },
@@ -50,42 +29,12 @@
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070218": {
-      "original_name": "NFHS Network 145: Jeff Davis High School vs. Irwin County High School Junior Varsity Girls Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:50.739Z",
-      "last_result": "network_error",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070224": {
-      "original_name": "NFHS Network 139: Away vs. The First Academy Middle School Girls Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:44.512Z",
-      "last_result": "http_error",
-      "last_video_at": null,
-      "consecutive_failures": 1,
-      "http_status": 502
-    },
     "2070230": {
       "original_name": "NFHS Network 133: Howard High School vs. Centennial High School Junior Varsity Girls Basketball @ 9 Dec 05:00 PM ET",
       "last_checked_at": "2026-12-09T21:55:48.784Z",
       "last_result": "video_not_decodable",
       "last_video_at": null,
       "consecutive_failures": 1
-    },
-    "2070243": {
-      "original_name": "NFHS Network 120: Caledonia High School vs. Unity Christian High School Freshman Girls Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:42.739Z",
-      "last_result": "video_not_decodable",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070245": {
-      "original_name": "NFHS Network 118: Haralson County High School vs. North Cobb Christian School Junior Varsity Boys Basketball @ 8 Dec 05:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:42.724Z",
-      "last_result": "http_error",
-      "last_video_at": null,
-      "consecutive_failures": 1,
-      "http_status": 502
     },
     "2070252": {
       "original_name": "NFHS Network 111: Sumter County High School vs. Deerfield-Windsor School Middle School Girls Basketball @ 9 Dec 05:00 PM ET",
@@ -101,63 +50,18 @@
       "last_video_at": null,
       "consecutive_failures": 1
     },
-    "2070273": {
-      "original_name": "NFHS Network 90: Temple High School vs. Wesleyan School Junior Varsity Boys Basketball @ 8 Dec 04:45 PM ET",
-      "last_checked_at": "2026-12-08T22:09:41.758Z",
-      "last_result": "http_error",
-      "last_video_at": null,
-      "consecutive_failures": 1,
-      "http_status": 502
-    },
-    "2070320": {
-      "original_name": "NFHS Network 45: Glynn Academy vs. Richmond Hill High School Junior Varsity Girls Basketball @ 8 Dec 04:30 PM ET",
-      "last_checked_at": "2026-12-08T22:09:41.145Z",
-      "last_result": "http_error",
-      "last_video_at": null,
-      "consecutive_failures": 1,
-      "http_status": 502
-    },
     "2070322": {
       "original_name": "NFHS Network 43: Cornerstone Charter Academy vs. The First Academy Middle School Boys Soccer @ 9 Dec 04:30 PM ET",
       "last_checked_at": "2026-12-09T21:55:46.824Z",
       "last_result": "video_not_decodable",
       "last_video_at": null,
       "consecutive_failures": 1
-    },
-    "2070332": {
-      "original_name": "NFHS Network 33: Meadowcreek High School vs. Archer High School Freshman Boys Basketball @ 8 Dec 04:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:40.612Z",
-      "last_result": "http_error",
-      "last_video_at": null,
-      "consecutive_failures": 1,
-      "http_status": 502
-    },
-    "2070338": {
-      "original_name": "NFHS Network 27: Blessed Trinity Catholic High School vs. North Oconee High School Varsity Girls Flag Football @ 8 Dec 04:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:39.708Z",
-      "last_result": "network_error",
-      "last_video_at": null,
-      "consecutive_failures": 1
-    },
-    "2070340": {
-      "original_name": "NFHS Network 25: Salem Christian High School vs. Bethlehem Christian School Middle School Boys And Girls Basketball @ 8 Dec 04:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:40.334Z",
-      "last_result": "http_error",
-      "last_video_at": null,
-      "consecutive_failures": 1,
-      "http_status": 502
-    },
-    "2070351": {
-      "original_name": "NFHS Network 14: Pace Academy vs. Columbus 2026 GHSA Div 2 Girls Flag Football Championship @ 8 Dec 02:00 PM ET",
-      "last_checked_at": "2026-12-08T22:09:39.410Z",
-      "last_result": "network_error",
-      "last_video_at": null,
-      "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-12-09T21:55:49.202Z",
-  "last_run_checks": 5,
+  "last_run_at": "2026-12-10T10:20:57.796Z",
+  "last_run_checks": 3,
   "last_run_outcomes": {
-    "video_not_decodable": 5
+    "network_error": 2,
+    "video_not_decodable": 1
   }
 }
