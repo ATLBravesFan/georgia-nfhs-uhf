@@ -1,6 +1,84 @@
 {
   "version": 1,
   "streams": {
+    "2066107": {
+      "original_name": "NFHS Network 4181: Mount Vernon High School vs. Oak Harbor High School Varsity Girls Flag Football @ 10 Dec 10:15 PM ET",
+      "last_checked_at": "2026-12-11T03:41:04.935Z",
+      "last_result": "video_not_decodable",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2066901": {
+      "original_name": "NFHS Network 3411: Mount Vernon High School vs. Oak Harbor High School Junior Varsity Girls Flag Football @ 10 Dec 09:00 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.433Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067089": {
+      "original_name": "NFHS Network 3223: Providence Christian Academy vs. Trinity Prep School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:05.066Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067149": {
+      "original_name": "NFHS Network 3163: Altha Public School vs. Liberty County High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:05.014Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067161": {
+      "original_name": "NFHS Network 3151: Hart County High School vs. Cedar Shoals High School Junior Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:12.271Z",
+      "last_result": "network_error",
+      "last_video_at": null,
+      "consecutive_failures": 1
+    },
+    "2067195": {
+      "original_name": "NFHS Network 3117: Warren County High School vs. Skyline High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:04.269Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067211": {
+      "original_name": "NFHS Network 3102: St. Pius X High School vs. Hope Christian High School Freshman Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:04.204Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067214": {
+      "original_name": "NFHS Network 3099: New Hampstead High School vs. Islands High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:04.135Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067255": {
+      "original_name": "NFHS Network 3058: Forbush High School vs. North Forsyth High School Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:04.066Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067258": {
+      "original_name": "NFHS Network 3055: Ridgeland High School vs. Oakwood Christian Academy Varsity Boys Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.983Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
     "2067276": {
       "original_name": "NFHS Network 3037: Stone Mountain High School vs. Buford High School Varsity Boys Riflery @ 10 Dec 05:00 AM ET",
       "last_checked_at": "2026-12-10T10:20:57.796Z",
@@ -21,6 +99,54 @@
       "last_result": "network_error",
       "last_video_at": null,
       "consecutive_failures": 1
+    },
+    "2067294": {
+      "original_name": "NFHS Network 3019: Wayne County High School vs. Lincoln County High School Varsity Girls Basketball @ 10 Dec 08:30 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.910Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067321": {
+      "original_name": "NFHS Network 2992: Anchor Christian Academy vs. Veritas Academy Varsity Boys Basketball @ 10 Dec 08:25 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.840Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067333": {
+      "original_name": "NFHS Network 2980: Sulligent High School vs. Marion County High School Junior Varsity Boys Basketball @ 10 Dec 08:15 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.777Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067375": {
+      "original_name": "NFHS Network 2938: Frederica Academy vs. Pinewood Christian Academy Varsity Boys Basketball @ 10 Dec 08:15 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.701Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067593": {
+      "original_name": "NFHS Network 2720: Signal Mountain Middle High School vs. Marion County High School Varsity Boys Wrestling @ 10 Dec 08:00 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.635Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
+    },
+    "2067600": {
+      "original_name": "NFHS Network 2714: Mountain View High School vs. Wellington High School Junior Varsity Boys Wrestling @ 10 Dec 08:00 PM ET",
+      "last_checked_at": "2026-12-11T03:41:03.585Z",
+      "last_result": "http_error",
+      "last_video_at": null,
+      "consecutive_failures": 1,
+      "http_status": 404
     },
     "2070208": {
       "original_name": "NFHS Network 155: Centennial High School vs. Howard High School Junior Varsity Boys Basketball @ 9 Dec 05:00 PM ET",
@@ -58,10 +184,11 @@
       "consecutive_failures": 1
     }
   },
-  "last_run_at": "2026-12-10T10:20:57.796Z",
-  "last_run_checks": 3,
+  "last_run_at": "2026-12-11T03:41:12.271Z",
+  "last_run_checks": 16,
   "last_run_outcomes": {
-    "network_error": 2,
-    "video_not_decodable": 1
+    "http_error": 14,
+    "video_not_decodable": 1,
+    "network_error": 1
   }
 }
