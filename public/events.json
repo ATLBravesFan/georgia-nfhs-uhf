@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11T23:43:19.689-05:00",
-  "eastern_date": "2026-12-11",
+  "generated_at": "2026-12-12T05:34:26.948-05:00",
+  "eastern_date": "2026-12-12",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
   "total_georgia_matches_found": 296,
-  "georgia_channel_count": 1,
+  "georgia_channel_count": 0,
   "currently_live_estimate": 0,
   "upcoming_next_7_days": 0,
-  "completed_today_but_still_visible": 295,
-  "placeholder_active": false,
+  "completed_today_but_still_visible": 0,
+  "placeholder_active": true,
   "directory_sources": {
     "GHSA": {
       "ok": true,
@@ -25,35 +25,5 @@
     }
   },
   "school_name_count": 662,
-  "channels": [
-    {
-      "id": "ga-nfhs-2065426",
-      "stream_id": 2065426,
-      "extension": "ts",
-      "original_name": "NFHS Network 4860: F.C. Boyd Christian School vs. Marion County High School Varsity Boys Basketball @ 11 Dec 09:00 PM ET",
-      "name": "F.C. Boyd Christian School vs. Marion County High School Varsity Boys Basketball",
-      "logo": "https://cdn.iptvboss.pro/logos/USA/NFHS001.alt.png",
-      "start": "2026-12-11T21:00:00.000-05:00",
-      "stop": "2026-12-11T23:30:00.000-05:00",
-      "sport": "Basketball",
-      "teams": [
-        "F.C. Boyd Christian School",
-        "Marion County High School"
-      ],
-      "matched_schools": [
-        {
-          "team": "Marion County High School",
-          "core": "marion county",
-          "confidence": 2
-        }
-      ],
-      "playback_verification": {
-        "status": "unverified",
-        "checked_at": null,
-        "last_video_at": null,
-        "reason": null,
-        "matchup_confirmed": false
-      }
-    }
-  ]
+  "channels": []
 }
