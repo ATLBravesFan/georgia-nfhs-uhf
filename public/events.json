@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T21:01:33.879-05:00",
-  "eastern_date": "2026-12-23",
+  "generated_at": "2026-12-24T06:02:45.458-05:00",
+  "eastern_date": "2026-12-24",
   "lookahead_days": 7,
   "category": "USA | NFHS Network",
   "source_stream_count": 5000,
@@ -25,7 +25,5 @@
     }
   },
   "school_name_count": 662,
-  "channels": [],
-  "playback_checked_at": "2026-12-11T03:41:12.271Z",
-  "playback_verification_method": "Short authorized-provider media sample and ffprobe; actual matchup identity is not confirmed"
+  "channels": []
 }
