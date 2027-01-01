@@ -523151,14 +523151,6526 @@
           }
         }
       ]
+    },
+    {
+      "captured_at": "2027-01-01T07:06:38.009Z",
+      "previous_latest_title_day": "2026-12-11",
+      "latest_title_day": "2027-12-11",
+      "added_slot_count": 0,
+      "removed_slot_count": 0,
+      "changed_slot_count": 4868,
+      "added_slots": [],
+      "removed_slots": [],
+      "changed_slots": [
+        {
+          "provider_nfhs_number": 1,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:10:00.000-05:00",
+              "after": "2027-12-11T08:10:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 2,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:15:00.000-05:00",
+              "after": "2027-12-11T08:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 3,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:25:00.000-05:00",
+              "after": "2027-12-11T08:25:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 4,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:30:00.000-05:00",
+              "after": "2027-12-11T08:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 5,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:30:00.000-05:00",
+              "after": "2027-12-11T08:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 6,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:35:00.000-05:00",
+              "after": "2027-12-11T08:35:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 7,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T08:45:00.000-05:00",
+              "after": "2027-12-11T08:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 8,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T09:00:00.000-05:00",
+              "after": "2027-12-11T09:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 9,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T09:10:00.000-05:00",
+              "after": "2027-12-11T09:10:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 10,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T09:15:00.000-05:00",
+              "after": "2027-12-11T09:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 11,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T09:15:00.000-05:00",
+              "after": "2027-12-11T09:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 12,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T09:25:00.000-05:00",
+              "after": "2027-12-11T09:25:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 13,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T09:30:00.000-05:00",
+              "after": "2027-12-11T09:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 14,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:00:00.000-05:00",
+              "after": "2027-12-11T10:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 15,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:00:00.000-05:00",
+              "after": "2027-12-11T10:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 16,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:00:00.000-05:00",
+              "after": "2027-12-11T10:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 17,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:00:00.000-05:00",
+              "after": "2027-12-11T10:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 18,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:10:00.000-05:00",
+              "after": "2027-12-11T10:10:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 19,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:15:00.000-05:00",
+              "after": "2027-12-11T10:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 20,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:25:00.000-05:00",
+              "after": "2027-12-11T10:25:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 21,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:30:00.000-05:00",
+              "after": "2027-12-11T10:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 22,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:30:00.000-05:00",
+              "after": "2027-12-11T10:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 23,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:35:00.000-05:00",
+              "after": "2027-12-11T10:35:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 24,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:40:00.000-05:00",
+              "after": "2027-12-11T10:40:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 25,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:45:00.000-05:00",
+              "after": "2027-12-11T10:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 26,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:45:00.000-05:00",
+              "after": "2027-12-11T10:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 27,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:55:00.000-05:00",
+              "after": "2027-12-11T10:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 28,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T10:55:00.000-05:00",
+              "after": "2027-12-11T10:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 29,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 30,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 31,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 32,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 33,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 34,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 35,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 36,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 37,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 38,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:00:00.000-05:00",
+              "after": "2027-12-11T11:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 39,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:10:00.000-05:00",
+              "after": "2027-12-11T11:10:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 40,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:15:00.000-05:00",
+              "after": "2027-12-11T11:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 41,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:30:00.000-05:00",
+              "after": "2027-12-11T11:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 42,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:30:00.000-05:00",
+              "after": "2027-12-11T11:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 43,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:30:00.000-05:00",
+              "after": "2027-12-11T11:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 44,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:30:00.000-05:00",
+              "after": "2027-12-11T11:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 45,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:45:00.000-05:00",
+              "after": "2027-12-11T11:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 46,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:50:00.000-05:00",
+              "after": "2027-12-11T11:50:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 47,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T11:50:00.000-05:00",
+              "after": "2027-12-11T11:50:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 48,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 49,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 50,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 51,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 52,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 53,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 54,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 55,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 56,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 57,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 58,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 59,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 60,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 61,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 62,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 63,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 64,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 65,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 66,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 67,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 68,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 69,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 70,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 71,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 72,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 73,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 74,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 75,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 76,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:00:00.000-05:00",
+              "after": "2027-12-11T12:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 77,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:15:00.000-05:00",
+              "after": "2027-12-11T12:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 78,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:30:00.000-05:00",
+              "after": "2027-12-11T12:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 79,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:30:00.000-05:00",
+              "after": "2027-12-11T12:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 80,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:30:00.000-05:00",
+              "after": "2027-12-11T12:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 81,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:30:00.000-05:00",
+              "after": "2027-12-11T12:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 82,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:45:00.000-05:00",
+              "after": "2027-12-11T12:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 83,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:45:00.000-05:00",
+              "after": "2027-12-11T12:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 84,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:50:00.000-05:00",
+              "after": "2027-12-11T12:50:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 85,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:55:00.000-05:00",
+              "after": "2027-12-11T12:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 86,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:55:00.000-05:00",
+              "after": "2027-12-11T12:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 87,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:55:00.000-05:00",
+              "after": "2027-12-11T12:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 88,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:55:00.000-05:00",
+              "after": "2027-12-11T12:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 89,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T12:55:00.000-05:00",
+              "after": "2027-12-11T12:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 90,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 91,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 92,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 93,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 94,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 95,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 96,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 97,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 98,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 99,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 100,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 101,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 102,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 103,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 104,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 105,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 106,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 107,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 108,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 109,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 110,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 111,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 112,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 113,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:00:00.000-05:00",
+              "after": "2027-12-11T13:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 114,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:15:00.000-05:00",
+              "after": "2027-12-11T13:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 115,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:15:00.000-05:00",
+              "after": "2027-12-11T13:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 116,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:20:00.000-05:00",
+              "after": "2027-12-11T13:20:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 117,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:20:00.000-05:00",
+              "after": "2027-12-11T13:20:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 118,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 119,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 120,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 121,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 122,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 123,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 124,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 125,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 126,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 127,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 128,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 129,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 130,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 131,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 132,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:30:00.000-05:00",
+              "after": "2027-12-11T13:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 133,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:35:00.000-05:00",
+              "after": "2027-12-11T13:35:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 134,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:35:00.000-05:00",
+              "after": "2027-12-11T13:35:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 135,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:45:00.000-05:00",
+              "after": "2027-12-11T13:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 136,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T13:55:00.000-05:00",
+              "after": "2027-12-11T13:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 137,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 138,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 139,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 140,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 141,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 142,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 143,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 144,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 145,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 146,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 147,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 148,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 149,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 150,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 151,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 152,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 153,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 154,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 155,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 156,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 157,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 158,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:00:00.000-05:00",
+              "after": "2027-12-11T14:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 159,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:05:00.000-05:00",
+              "after": "2027-12-11T14:05:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 160,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:25:00.000-05:00",
+              "after": "2027-12-11T14:25:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 161,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 162,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 163,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 164,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 165,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 166,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 167,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 168,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 169,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 170,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 171,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 172,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 173,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 174,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 175,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 176,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 177,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 178,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 179,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 180,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 181,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 182,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:30:00.000-05:00",
+              "after": "2027-12-11T14:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 183,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:45:00.000-05:00",
+              "after": "2027-12-11T14:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 184,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T14:59:00.000-05:00",
+              "after": "2027-12-11T14:59:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 185,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 186,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 187,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 188,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 189,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 190,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 191,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 192,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 193,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 194,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 195,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 196,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 197,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 198,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 199,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 200,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 201,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 202,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 203,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 204,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 205,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 206,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 207,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 208,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 209,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 210,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:00:00.000-05:00",
+              "after": "2027-12-11T15:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 211,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:10:00.000-05:00",
+              "after": "2027-12-11T15:10:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 212,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:20:00.000-05:00",
+              "after": "2027-12-11T15:20:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 213,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 214,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 215,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 216,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 217,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 218,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 219,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 220,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 221,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 222,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 223,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 224,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 225,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 226,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:30:00.000-05:00",
+              "after": "2027-12-11T15:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 227,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:40:00.000-05:00",
+              "after": "2027-12-11T15:40:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 228,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:45:00.000-05:00",
+              "after": "2027-12-11T15:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 229,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:45:00.000-05:00",
+              "after": "2027-12-11T15:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 230,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:45:00.000-05:00",
+              "after": "2027-12-11T15:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 231,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:55:00.000-05:00",
+              "after": "2027-12-11T15:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 232,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:55:00.000-05:00",
+              "after": "2027-12-11T15:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 233,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:55:00.000-05:00",
+              "after": "2027-12-11T15:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 234,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T15:55:00.000-05:00",
+              "after": "2027-12-11T15:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 235,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 236,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 237,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 238,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 239,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 240,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 241,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 242,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 243,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 244,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 245,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 246,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 247,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 248,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 249,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 250,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 251,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 252,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 253,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 254,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 255,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 256,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 257,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 258,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 259,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 260,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 261,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 262,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 263,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 264,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 265,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 266,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 267,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 268,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 269,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 270,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 271,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 272,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 273,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 274,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 275,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 276,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 277,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 278,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 279,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 280,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 281,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 282,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 283,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 284,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:00:00.000-05:00",
+              "after": "2027-12-11T16:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 285,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:15:00.000-05:00",
+              "after": "2027-12-11T16:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 286,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:15:00.000-05:00",
+              "after": "2027-12-11T16:15:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 287,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:20:00.000-05:00",
+              "after": "2027-12-11T16:20:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 288,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 289,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 290,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 291,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 292,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 293,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 294,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 295,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 296,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 297,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 298,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 299,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 300,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 301,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 302,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 303,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 304,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 305,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 306,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 307,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 308,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 309,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 310,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 311,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 312,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 313,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 314,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 315,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 316,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 317,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 318,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 319,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 320,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 321,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 322,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 323,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 324,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 325,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 326,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 327,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 328,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 329,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 330,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 331,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 332,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 333,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 334,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 335,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 336,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 337,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 338,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 339,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 340,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 341,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 342,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 343,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:30:00.000-05:00",
+              "after": "2027-12-11T16:30:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 344,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:39:00.000-05:00",
+              "after": "2027-12-11T16:39:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 345,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:40:00.000-05:00",
+              "after": "2027-12-11T16:40:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 346,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 347,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 348,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 349,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 350,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 351,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 352,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 353,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 354,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 355,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 356,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 357,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 358,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 359,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 360,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:45:00.000-05:00",
+              "after": "2027-12-11T16:45:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 361,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:50:00.000-05:00",
+              "after": "2027-12-11T16:50:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 362,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:50:00.000-05:00",
+              "after": "2027-12-11T16:50:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 363,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:50:00.000-05:00",
+              "after": "2027-12-11T16:50:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 364,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:54:00.000-05:00",
+              "after": "2027-12-11T16:54:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 365,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:55:00.000-05:00",
+              "after": "2027-12-11T16:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 366,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:55:00.000-05:00",
+              "after": "2027-12-11T16:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 367,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T16:55:00.000-05:00",
+              "after": "2027-12-11T16:55:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 368,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 369,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 370,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 371,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 372,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 373,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 374,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 375,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 376,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 377,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 378,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 379,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 380,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 381,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 382,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 383,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 384,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 385,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 386,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 387,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 388,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 389,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 390,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 391,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 392,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 393,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 394,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 395,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 396,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 397,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 398,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 399,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 400,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 401,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 402,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 403,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 404,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 405,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 406,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 407,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 408,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 409,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 410,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 411,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 412,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 413,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 414,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 415,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 416,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 417,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 418,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 419,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 420,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 421,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 422,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 423,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 424,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 425,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 426,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 427,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 428,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 429,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 430,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 431,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 432,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 433,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 434,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 435,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 436,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 437,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 438,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 439,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 440,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 441,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 442,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 443,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 444,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 445,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 446,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 447,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 448,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 449,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 450,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 451,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 452,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 453,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 454,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 455,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 456,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 457,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 458,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 459,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 460,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 461,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 462,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 463,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 464,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 465,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 466,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 467,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 468,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 469,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 470,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 471,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 472,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 473,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 474,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 475,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 476,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 477,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 478,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 479,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 480,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 481,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 482,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 483,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 484,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 485,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 486,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 487,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 488,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 489,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 490,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 491,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 492,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 493,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 494,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 495,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 496,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 497,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 498,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 499,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        },
+        {
+          "provider_nfhs_number": 500,
+          "changes": {
+            "provider_start": {
+              "before": "2026-12-11T17:00:00.000-05:00",
+              "after": "2027-12-11T17:00:00.000-05:00"
+            },
+            "provider_day": {
+              "before": "2026-12-11",
+              "after": "2027-12-11"
+            }
+          }
+        }
+      ]
     }
   ],
-  "last_change_at": "2026-12-12T10:34:26.425Z",
+  "last_change_at": "2027-01-01T07:06:38.009Z",
   "current": {
     "stream_count": 5000,
-    "latest_title_day": "2026-12-11",
+    "latest_title_day": "2027-12-11",
     "title_day_counts": {
-      "2026-12-11": 4868,
+      "2027-12-11": 4868,
       "undated": 132
     }
   }
